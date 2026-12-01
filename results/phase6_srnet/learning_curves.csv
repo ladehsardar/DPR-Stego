@@ -1,0 +1,11 @@
+task,step,train loss,train accuracy %,test accuracy %
+cover vs stego,2000,0.694,51.727,48.125
+cover vs stego,4000,0.693,52.025,50.25
+cover vs stego,6000,0.691,52.778,51.125
+cover vs stego,8000,0.688,54.272,50.375
+cover vs stego,10000,0.686,54.917,48.875
+cover vs control,2000,0.021,99.305,99.75
+cover vs control,4000,0.005,99.845,100.0
+cover vs control,6000,0.002,99.938,100.0
+cover vs control,8000,0.001,99.952,100.0
+cover vs control,10000,0.0,99.992,100.0

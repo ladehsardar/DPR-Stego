@@ -1,0 +1,39 @@
+DPR-Stego Phase 4 tuning: summary
+10 tuning images | 50 DDIM steps | generation guidance 7.5 | device NVIDIA GeForce RTX 4090
+info = information per hidden value usable by confidence decoding (bits; higher is better)
+
+A. Running backwards: variants (oracle = generated latent, no image)
+                     seconds_per_inversion  oracle accuracy  oracle info  png accuracy  png info  jpeg70 accuracy  jpeg70 info
+variant                                                                                                                       
+standard g1                         1.9927           0.9250       0.7462        0.8644    0.5471           0.7837       0.3190
+standard g7.5                       2.9224           0.9411       0.7959        0.8688    0.5572           0.7830       0.3152
+fixed-point g1 x3                   7.9575           0.9507       0.8182        0.8697    0.5555           0.7839       0.3137
+fixed-point g7.5 x2                 8.7750           0.9797       0.9073        0.8717    0.5566           0.7808       0.3069
+fixed-point g7.5 x5                17.5591           0.9860       0.9329        0.8726    0.5574           0.7812       0.3063
+
+B. Latent refinement (latent error = distance to the true latent; lower is better), then standard g1
+learning rate               0.003    0.010    0.030
+seconds_per_refinement    12.6696  12.6677  12.6671
+png latent error @0        0.1494   0.1494   0.1494
+png latent error @10       0.1440   0.1362   0.1296
+png latent error @25       0.1371   0.1231   0.1142
+png latent error @50       0.1275   0.1104   0.1014
+png latent error @100      0.1153   0.0986   0.0892
+png accuracy               0.9005   0.9104   0.9135
+png info                   0.6370   0.6672   0.6774
+jpeg70 latent error @0     0.2913   0.2913   0.2913
+jpeg70 latent error @10    0.2873   0.2807   0.2739
+jpeg70 latent error @25    0.2819   0.2708   0.2622
+jpeg70 latent error @50    0.2748   0.2610   0.2527
+jpeg70 latent error @100   0.2654   0.2520   0.2456
+jpeg70 accuracy            0.8072   0.8158   0.8178
+jpeg70 info                0.3473   0.3548   0.3550
+
+C. Together: best variant 'standard g7.5', best learning rate 0.03
+receiver                Phase 3 receiver (encoder, standard g1)  encoder + standard g7.5  refined (lr 0.03) + standard g1  refined (lr 0.03) + standard g7.5
+png accuracy                                             0.8644                   0.8688                           0.9135                             0.9269
+png info plain                                           0.4275                   0.4393                           0.5754                             0.6225
+png info confidence                                      0.5471                   0.5572                           0.6774                             0.7055
+jpeg70 accuracy                                          0.7837                   0.7830                           0.8178                             0.8176
+jpeg70 info plain                                        0.2466                   0.2454                           0.3152                             0.3147
+jpeg70 info confidence                                   0.3190                   0.3152                           0.3550                             0.3485

@@ -1,0 +1,3 @@
+task,train pairs,test pairs,train accuracy %,test accuracy %,test low 95%,test high 95%,p (vs guessing),pair accuracy %,pair low 95%,pair high 95%,pair p (vs guessing),minutes
+cover vs stego,1600,400,54.9172,48.875,45.4248,52.336,0.5478,51.0,46.1149,55.8661,0.7264,18.7591
+cover vs control,800,200,99.9922,100.0,99.0488,100.0,0.0,100.0,98.1155,100.0,0.0,18.6746

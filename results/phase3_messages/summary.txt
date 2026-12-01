@@ -1,0 +1,26 @@
+DPR-Stego Phase 3: summary
+model sd2-community/stable-diffusion-2-1-base | 200 images | 50 DDIM steps | guidance 7.5 | inversion guidance 1.0
+device NVIDIA GeForce RTX 4090 | torch 2.14.1+cu126 | diffusers 0.43.0
+time per image: generate 2.5 s, one inversion 1.3 s; decoding all 12800 cases took 2.1 min
+
+Noise check (3276800 values): mean +0.0007, std 0.9995, share positive 0.5005, KS test against N(0,1) p = 0.260
+Raw bit accuracy before decoding: png 0.8714, jpeg90 0.8325, jpeg70 0.7812, jpeg50 0.7479
+
+Message success rate (% of images whose whole message came back exactly)
+                 png 0/1  png conf  jpeg90 0/1  jpeg90 conf  jpeg70 0/1  jpeg70 conf  jpeg50 0/1  jpeg50 conf
+code       bits                                                                                              
+rep64      256     100.0     100.0       100.0        100.0        94.5         98.0        88.5         96.0
+rep32      512     100.0     100.0        92.0         97.5        70.0         86.0        50.0         71.0
+rep16      1024     72.0      98.0        33.0         79.5        14.0         41.5         5.0         21.5
+rep16+LDPC 512     100.0     100.0       100.0        100.0        97.0         99.0        91.5         98.0
+rep8+LDPC  1024    100.0     100.0        99.0        100.0        86.0         97.0        72.0         89.5
+rep4+LDPC  2048    100.0     100.0        86.0         98.0        55.0         81.0        32.5         65.5
+rep2+LDPC  4096     81.0      99.0        40.5         79.0        10.5         38.5         3.5         16.0
+rep1+LDPC  8192      0.0      46.0         0.0          9.5         0.0          1.5         0.0          1.0
+
+Largest message with at least 95% success (bits per image)
+        plain 0/1  confidence
+png          2048        4096
+jpeg90       1024        2048
+jpeg70        512        1024
+jpeg50          0         512

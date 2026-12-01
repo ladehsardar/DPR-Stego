@@ -1,0 +1,74 @@
+{
+  "config": {
+    "ladder": [
+      16,
+      12,
+      10,
+      8,
+      6,
+      5,
+      4,
+      3,
+      2,
+      1
+    ],
+    "low_rates": [
+      "1/3",
+      "2/5"
+    ],
+    "high_rates_png": [
+      "9/16",
+      "5/8",
+      "11/16",
+      "3/4"
+    ],
+    "calibration_bins": 128,
+    "stage_seconds": {
+      "standard": 2.0,
+      "clean-up": 40.0,
+      "exact": 12.0
+    },
+    "workers": "auto"
+  },
+  "images": 200,
+  "channels": [
+    "png",
+    "jpeg90",
+    "jpeg70",
+    "jpeg50",
+    "resize50",
+    "noise5",
+    "blur3",
+    "median3"
+  ],
+  "file_kind": {
+    "png": "png file",
+    "jpeg90": "jpeg90",
+    "jpeg70": "jpeg70",
+    "jpeg50": "jpeg50",
+    "resize50": "resized",
+    "noise5": "png file",
+    "blur3": "png file",
+    "median3": "png file"
+  },
+  "improved": {
+    "png": "exact",
+    "jpeg90": "clean-up",
+    "jpeg70": "clean-up",
+    "jpeg50": "clean-up",
+    "resize50": "clean-up",
+    "noise5": "clean-up",
+    "blur3": "clean-up",
+    "median3": "clean-up"
+  },
+  "calibration_bins": 128,
+  "workers": 32,
+  "decoding_seconds": 236.483012676239,
+  "undetected": {
+    "decodes": 100800,
+    "passed the check": 75388,
+    "passed but wrong": 2,
+    "selection: messages accepted but wrong": 1,
+    "selection: messages decided": 20000
+  }
+}

@@ -1,0 +1,31 @@
+{
+  "config": {
+    "tasks": [
+      "stego",
+      "control"
+    ],
+    "train_share": 0.8,
+    "crop": 256,
+    "batch_pairs": 16,
+    "iterations": 10000,
+    "lr": 0.001,
+    "lr_drop": 0.7,
+    "weight_decay": 0.0002,
+    "eval_every": 2000,
+    "seed": 7070,
+    "allow_cpu": false
+  },
+  "environment": {
+    "python": "3.12.3",
+    "os": "Linux-6.8.0-142-generic-x86_64-with-glibc2.39",
+    "torch": "2.14.1+cu126",
+    "cuda": "12.6",
+    "cudnn": 91002,
+    "diffusers": "0.43.0",
+    "transformers": "5.23.0",
+    "device": "NVIDIA GeForce RTX 4090",
+    "gpu_memory_gb": 23.5,
+    "tf32": false,
+    "dtype": "float32"
+  }
+}

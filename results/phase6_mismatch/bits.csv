@@ -1,0 +1,16 @@
+condition,channel,images,bit accuracy,signs changed vs reference %,values changed vs reference (mean abs)
+reference,png,200,0.87141,0.0,0.0
+reference,jpeg70,200,0.78118,0.0,0.0
+receiver fp16,png,200,0.8714,0.21713,0.00564
+receiver fp16,jpeg70,200,0.78117,0.27136,0.00696
+receiver TF32,png,200,0.87141,0.02057,0.00047
+receiver TF32,jpeg70,200,0.78119,0.02396,0.00057
+receiver 25 steps,png,200,0.86225,2.73596,0.06811
+receiver 25 steps,jpeg70,200,0.77844,2.59088,0.0647
+receiver 100 steps,png,200,0.87559,1.75308,0.0444
+receiver 100 steps,jpeg70,200,0.782,1.63879,0.0412
+receiver trailing steps,png,200,0.87026,0.44669,0.01064
+receiver trailing steps,jpeg70,200,0.78083,0.38242,0.00921
+sender fp16,png,200,0.87112,2.89911,0.06749
+sender fp16,jpeg70,200,0.78098,12.21295,0.28333
+receiver on CPU,png,10,0.86821,0.0,0.0

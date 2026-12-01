@@ -1,0 +1,7 @@
+task,pairs,classifier,accuracy %,low 95%,high 95%
+cover vs stego,2000,FLD ensemble (NS-DSer),50.625,49.076,52.173
+cover vs stego,2000,logistic regression,50.15,48.601,51.699
+cover vs stego,2000,25 nearest neighbours,50.95,49.401,52.498
+cover vs control,1000,FLD ensemble (NS-DSer),100.0,99.808,100.0
+cover vs control,1000,logistic regression,100.0,99.808,100.0
+cover vs control,1000,25 nearest neighbours,100.0,99.808,100.0

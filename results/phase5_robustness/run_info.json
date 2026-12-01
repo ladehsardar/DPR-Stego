@@ -1,0 +1,190 @@
+{
+  "config": {
+    "n_images": 200,
+    "channels": [
+      "resize50",
+      "noise5",
+      "blur3",
+      "median3"
+    ],
+    "noise_std": 0.05,
+    "blur_sigma": 0.8,
+    "channel_seed": 5050,
+    "refine_steps": 300,
+    "lr": 0.03,
+    "refine_tf32": true,
+    "regen_checks": 3,
+    "ladder": [
+      16,
+      12,
+      10,
+      8,
+      6,
+      5,
+      4,
+      3,
+      2,
+      1
+    ],
+    "low_rates": [
+      "1/3",
+      "2/5"
+    ],
+    "repetition": [
+      64,
+      32
+    ],
+    "calibration_bins": 128,
+    "workers": "auto",
+    "allow_cpu": false
+  },
+  "phase3_config": {
+    "model_id": "sd2-community/stable-diffusion-2-1-base",
+    "n_images": 200,
+    "height": 512,
+    "width": 512,
+    "num_steps": 50,
+    "guidance_scale": 7.5,
+    "inversion_guidance": 1.0,
+    "batch_size": 4,
+    "attention_slicing": false,
+    "seed": 3030,
+    "key_label": "DPR-Stego Phase 3 experiment key",
+    "jpeg_qualities": [
+      90,
+      70,
+      50
+    ],
+    "codes": [
+      [
+        64,
+        false
+      ],
+      [
+        32,
+        false
+      ],
+      [
+        16,
+        false
+      ],
+      [
+        16,
+        true
+      ],
+      [
+        8,
+        true
+      ],
+      [
+        4,
+        true
+      ],
+      [
+        2,
+        true
+      ],
+      [
+        1,
+        true
+      ]
+    ],
+    "main_code": [
+      4,
+      true
+    ],
+    "ldpc_seed": 0,
+    "ldpc_max_iter": 100,
+    "ldpc_alpha": 0.8,
+    "n_examples_to_save": 8,
+    "allow_cpu": false
+  },
+  "environment": {
+    "python": "3.12.3",
+    "os": "Linux-6.8.0-142-generic-x86_64-with-glibc2.39",
+    "torch": "2.14.1+cu126",
+    "cuda": "12.6",
+    "cudnn": 91002,
+    "diffusers": "0.43.0",
+    "transformers": "5.23.0",
+    "device": "NVIDIA GeForce RTX 4090",
+    "gpu_memory_gb": 23.5,
+    "tf32": false,
+    "dtype": "float32"
+  },
+  "codes": [
+    {
+      "name": "rep64",
+      "bits": 256
+    },
+    {
+      "name": "rep32",
+      "bits": 512
+    },
+    {
+      "name": "rep16+LDPC",
+      "bits": 512
+    },
+    {
+      "name": "rep12+LDPC",
+      "bits": 682
+    },
+    {
+      "name": "rep10+LDPC",
+      "bits": 819
+    },
+    {
+      "name": "rep8+LDPC",
+      "bits": 1024
+    },
+    {
+      "name": "rep6+LDPC",
+      "bits": 1365
+    },
+    {
+      "name": "rep5+LDPC",
+      "bits": 1638
+    },
+    {
+      "name": "rep4+LDPC",
+      "bits": 2048
+    },
+    {
+      "name": "rep3+LDPC",
+      "bits": 2730
+    },
+    {
+      "name": "rep2+LDPC",
+      "bits": 4096
+    },
+    {
+      "name": "LDPC 1/3",
+      "bits": 5461
+    },
+    {
+      "name": "LDPC 2/5",
+      "bits": 6553
+    },
+    {
+      "name": "rep1+LDPC",
+      "bits": 8192
+    }
+  ],
+  "calibration_bins": 128,
+  "workers": 32,
+  "decoding_seconds": 147.626935005188,
+  "regen_checks": [
+    [
+      0.05575720965862274,
+      0.999755859375
+    ],
+    [
+      0.056353867053985596,
+      0.99908447265625
+    ],
+    [
+      0.04990255832672119,
+      0.9998779296875
+    ]
+  ]
+}

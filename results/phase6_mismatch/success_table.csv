@@ -1,0 +1,541 @@
+condition,channel,code,bits,decoder,success
+receiver 100 steps,jpeg70,LDPC 1/3,5461,calibrated,10.5
+receiver 100 steps,jpeg70,LDPC 1/3,5461,confidence,10.0
+receiver 100 steps,jpeg70,LDPC 1/3,5461,plain 0/1,1.0
+receiver 100 steps,jpeg70,LDPC 2/5,6553,calibrated,8.5
+receiver 100 steps,jpeg70,LDPC 2/5,6553,confidence,7.5
+receiver 100 steps,jpeg70,LDPC 2/5,6553,plain 0/1,0.5
+receiver 100 steps,jpeg70,rep1+LDPC,8192,calibrated,2.0
+receiver 100 steps,jpeg70,rep1+LDPC,8192,confidence,1.5
+receiver 100 steps,jpeg70,rep1+LDPC,8192,plain 0/1,0.0
+receiver 100 steps,jpeg70,rep10+LDPC,819,calibrated,97.5
+receiver 100 steps,jpeg70,rep10+LDPC,819,confidence,97.5
+receiver 100 steps,jpeg70,rep10+LDPC,819,plain 0/1,90.5
+receiver 100 steps,jpeg70,rep12+LDPC,682,calibrated,98.0
+receiver 100 steps,jpeg70,rep12+LDPC,682,confidence,98.0
+receiver 100 steps,jpeg70,rep12+LDPC,682,plain 0/1,94.5
+receiver 100 steps,jpeg70,rep16+LDPC,512,calibrated,99.0
+receiver 100 steps,jpeg70,rep16+LDPC,512,confidence,99.0
+receiver 100 steps,jpeg70,rep16+LDPC,512,plain 0/1,96.5
+receiver 100 steps,jpeg70,rep2+LDPC,4096,calibrated,39.5
+receiver 100 steps,jpeg70,rep2+LDPC,4096,confidence,38.0
+receiver 100 steps,jpeg70,rep2+LDPC,4096,plain 0/1,11.0
+receiver 100 steps,jpeg70,rep3+LDPC,2730,calibrated,70.0
+receiver 100 steps,jpeg70,rep3+LDPC,2730,confidence,68.5
+receiver 100 steps,jpeg70,rep3+LDPC,2730,plain 0/1,17.5
+receiver 100 steps,jpeg70,rep4+LDPC,2048,calibrated,81.5
+receiver 100 steps,jpeg70,rep4+LDPC,2048,confidence,81.0
+receiver 100 steps,jpeg70,rep4+LDPC,2048,plain 0/1,56.0
+receiver 100 steps,jpeg70,rep5+LDPC,1638,calibrated,88.5
+receiver 100 steps,jpeg70,rep5+LDPC,1638,confidence,88.5
+receiver 100 steps,jpeg70,rep5+LDPC,1638,plain 0/1,54.0
+receiver 100 steps,jpeg70,rep6+LDPC,1365,calibrated,93.0
+receiver 100 steps,jpeg70,rep6+LDPC,1365,confidence,92.5
+receiver 100 steps,jpeg70,rep6+LDPC,1365,plain 0/1,77.0
+receiver 100 steps,jpeg70,rep8+LDPC,1024,calibrated,96.5
+receiver 100 steps,jpeg70,rep8+LDPC,1024,confidence,97.0
+receiver 100 steps,jpeg70,rep8+LDPC,1024,plain 0/1,86.0
+receiver 100 steps,png,LDPC 1/3,5461,calibrated,87.0
+receiver 100 steps,png,LDPC 1/3,5461,confidence,85.5
+receiver 100 steps,png,LDPC 1/3,5461,plain 0/1,21.5
+receiver 100 steps,png,LDPC 2/5,6553,calibrated,77.0
+receiver 100 steps,png,LDPC 2/5,6553,confidence,76.5
+receiver 100 steps,png,LDPC 2/5,6553,plain 0/1,11.0
+receiver 100 steps,png,rep1+LDPC,8192,calibrated,51.0
+receiver 100 steps,png,rep1+LDPC,8192,confidence,49.5
+receiver 100 steps,png,rep1+LDPC,8192,plain 0/1,0.0
+receiver 100 steps,png,rep10+LDPC,819,calibrated,100.0
+receiver 100 steps,png,rep10+LDPC,819,confidence,100.0
+receiver 100 steps,png,rep10+LDPC,819,plain 0/1,100.0
+receiver 100 steps,png,rep12+LDPC,682,calibrated,100.0
+receiver 100 steps,png,rep12+LDPC,682,confidence,100.0
+receiver 100 steps,png,rep12+LDPC,682,plain 0/1,100.0
+receiver 100 steps,png,rep16+LDPC,512,calibrated,100.0
+receiver 100 steps,png,rep16+LDPC,512,confidence,100.0
+receiver 100 steps,png,rep16+LDPC,512,plain 0/1,100.0
+receiver 100 steps,png,rep2+LDPC,4096,calibrated,99.0
+receiver 100 steps,png,rep2+LDPC,4096,confidence,99.5
+receiver 100 steps,png,rep2+LDPC,4096,plain 0/1,83.5
+receiver 100 steps,png,rep3+LDPC,2730,calibrated,100.0
+receiver 100 steps,png,rep3+LDPC,2730,confidence,100.0
+receiver 100 steps,png,rep3+LDPC,2730,plain 0/1,90.0
+receiver 100 steps,png,rep4+LDPC,2048,calibrated,100.0
+receiver 100 steps,png,rep4+LDPC,2048,confidence,100.0
+receiver 100 steps,png,rep4+LDPC,2048,plain 0/1,100.0
+receiver 100 steps,png,rep5+LDPC,1638,calibrated,100.0
+receiver 100 steps,png,rep5+LDPC,1638,confidence,100.0
+receiver 100 steps,png,rep5+LDPC,1638,plain 0/1,100.0
+receiver 100 steps,png,rep6+LDPC,1365,calibrated,100.0
+receiver 100 steps,png,rep6+LDPC,1365,confidence,100.0
+receiver 100 steps,png,rep6+LDPC,1365,plain 0/1,100.0
+receiver 100 steps,png,rep8+LDPC,1024,calibrated,100.0
+receiver 100 steps,png,rep8+LDPC,1024,confidence,100.0
+receiver 100 steps,png,rep8+LDPC,1024,plain 0/1,100.0
+receiver 25 steps,jpeg70,LDPC 1/3,5461,calibrated,10.5
+receiver 25 steps,jpeg70,LDPC 1/3,5461,confidence,10.5
+receiver 25 steps,jpeg70,LDPC 1/3,5461,plain 0/1,1.0
+receiver 25 steps,jpeg70,LDPC 2/5,6553,calibrated,8.0
+receiver 25 steps,jpeg70,LDPC 2/5,6553,confidence,7.0
+receiver 25 steps,jpeg70,LDPC 2/5,6553,plain 0/1,0.0
+receiver 25 steps,jpeg70,rep1+LDPC,8192,calibrated,2.0
+receiver 25 steps,jpeg70,rep1+LDPC,8192,confidence,1.5
+receiver 25 steps,jpeg70,rep1+LDPC,8192,plain 0/1,0.0
+receiver 25 steps,jpeg70,rep10+LDPC,819,calibrated,97.5
+receiver 25 steps,jpeg70,rep10+LDPC,819,confidence,97.5
+receiver 25 steps,jpeg70,rep10+LDPC,819,plain 0/1,90.5
+receiver 25 steps,jpeg70,rep12+LDPC,682,calibrated,98.0
+receiver 25 steps,jpeg70,rep12+LDPC,682,confidence,98.5
+receiver 25 steps,jpeg70,rep12+LDPC,682,plain 0/1,93.0
+receiver 25 steps,jpeg70,rep16+LDPC,512,calibrated,99.0
+receiver 25 steps,jpeg70,rep16+LDPC,512,confidence,99.0
+receiver 25 steps,jpeg70,rep16+LDPC,512,plain 0/1,96.5
+receiver 25 steps,jpeg70,rep2+LDPC,4096,calibrated,37.5
+receiver 25 steps,jpeg70,rep2+LDPC,4096,confidence,36.5
+receiver 25 steps,jpeg70,rep2+LDPC,4096,plain 0/1,9.0
+receiver 25 steps,jpeg70,rep3+LDPC,2730,calibrated,68.5
+receiver 25 steps,jpeg70,rep3+LDPC,2730,confidence,68.0
+receiver 25 steps,jpeg70,rep3+LDPC,2730,plain 0/1,16.5
+receiver 25 steps,jpeg70,rep4+LDPC,2048,calibrated,80.0
+receiver 25 steps,jpeg70,rep4+LDPC,2048,confidence,80.5
+receiver 25 steps,jpeg70,rep4+LDPC,2048,plain 0/1,53.5
+receiver 25 steps,jpeg70,rep5+LDPC,1638,calibrated,88.0
+receiver 25 steps,jpeg70,rep5+LDPC,1638,confidence,87.5
+receiver 25 steps,jpeg70,rep5+LDPC,1638,plain 0/1,52.5
+receiver 25 steps,jpeg70,rep6+LDPC,1365,calibrated,92.5
+receiver 25 steps,jpeg70,rep6+LDPC,1365,confidence,92.5
+receiver 25 steps,jpeg70,rep6+LDPC,1365,plain 0/1,76.0
+receiver 25 steps,jpeg70,rep8+LDPC,1024,calibrated,96.0
+receiver 25 steps,jpeg70,rep8+LDPC,1024,confidence,96.5
+receiver 25 steps,jpeg70,rep8+LDPC,1024,plain 0/1,85.5
+receiver 25 steps,png,LDPC 1/3,5461,calibrated,77.5
+receiver 25 steps,png,LDPC 1/3,5461,confidence,76.5
+receiver 25 steps,png,LDPC 1/3,5461,plain 0/1,7.5
+receiver 25 steps,png,LDPC 2/5,6553,calibrated,69.5
+receiver 25 steps,png,LDPC 2/5,6553,confidence,69.0
+receiver 25 steps,png,LDPC 2/5,6553,plain 0/1,3.0
+receiver 25 steps,png,rep1+LDPC,8192,calibrated,35.5
+receiver 25 steps,png,rep1+LDPC,8192,confidence,35.5
+receiver 25 steps,png,rep1+LDPC,8192,plain 0/1,0.0
+receiver 25 steps,png,rep10+LDPC,819,calibrated,100.0
+receiver 25 steps,png,rep10+LDPC,819,confidence,100.0
+receiver 25 steps,png,rep10+LDPC,819,plain 0/1,100.0
+receiver 25 steps,png,rep12+LDPC,682,calibrated,100.0
+receiver 25 steps,png,rep12+LDPC,682,confidence,100.0
+receiver 25 steps,png,rep12+LDPC,682,plain 0/1,100.0
+receiver 25 steps,png,rep16+LDPC,512,calibrated,100.0
+receiver 25 steps,png,rep16+LDPC,512,confidence,100.0
+receiver 25 steps,png,rep16+LDPC,512,plain 0/1,100.0
+receiver 25 steps,png,rep2+LDPC,4096,calibrated,98.5
+receiver 25 steps,png,rep2+LDPC,4096,confidence,98.0
+receiver 25 steps,png,rep2+LDPC,4096,plain 0/1,71.5
+receiver 25 steps,png,rep3+LDPC,2730,calibrated,100.0
+receiver 25 steps,png,rep3+LDPC,2730,confidence,100.0
+receiver 25 steps,png,rep3+LDPC,2730,plain 0/1,83.0
+receiver 25 steps,png,rep4+LDPC,2048,calibrated,100.0
+receiver 25 steps,png,rep4+LDPC,2048,confidence,100.0
+receiver 25 steps,png,rep4+LDPC,2048,plain 0/1,99.5
+receiver 25 steps,png,rep5+LDPC,1638,calibrated,100.0
+receiver 25 steps,png,rep5+LDPC,1638,confidence,100.0
+receiver 25 steps,png,rep5+LDPC,1638,plain 0/1,99.5
+receiver 25 steps,png,rep6+LDPC,1365,calibrated,100.0
+receiver 25 steps,png,rep6+LDPC,1365,confidence,100.0
+receiver 25 steps,png,rep6+LDPC,1365,plain 0/1,100.0
+receiver 25 steps,png,rep8+LDPC,1024,calibrated,100.0
+receiver 25 steps,png,rep8+LDPC,1024,confidence,100.0
+receiver 25 steps,png,rep8+LDPC,1024,plain 0/1,100.0
+receiver TF32,jpeg70,LDPC 1/3,5461,calibrated,10.5
+receiver TF32,jpeg70,LDPC 1/3,5461,confidence,10.0
+receiver TF32,jpeg70,LDPC 1/3,5461,plain 0/1,1.0
+receiver TF32,jpeg70,LDPC 2/5,6553,calibrated,8.5
+receiver TF32,jpeg70,LDPC 2/5,6553,confidence,7.5
+receiver TF32,jpeg70,LDPC 2/5,6553,plain 0/1,0.0
+receiver TF32,jpeg70,rep1+LDPC,8192,calibrated,2.0
+receiver TF32,jpeg70,rep1+LDPC,8192,confidence,1.5
+receiver TF32,jpeg70,rep1+LDPC,8192,plain 0/1,0.0
+receiver TF32,jpeg70,rep10+LDPC,819,calibrated,97.5
+receiver TF32,jpeg70,rep10+LDPC,819,confidence,97.5
+receiver TF32,jpeg70,rep10+LDPC,819,plain 0/1,92.5
+receiver TF32,jpeg70,rep12+LDPC,682,calibrated,98.0
+receiver TF32,jpeg70,rep12+LDPC,682,confidence,98.5
+receiver TF32,jpeg70,rep12+LDPC,682,plain 0/1,95.0
+receiver TF32,jpeg70,rep16+LDPC,512,calibrated,99.0
+receiver TF32,jpeg70,rep16+LDPC,512,confidence,99.0
+receiver TF32,jpeg70,rep16+LDPC,512,plain 0/1,97.0
+receiver TF32,jpeg70,rep2+LDPC,4096,calibrated,39.0
+receiver TF32,jpeg70,rep2+LDPC,4096,confidence,38.5
+receiver TF32,jpeg70,rep2+LDPC,4096,plain 0/1,10.5
+receiver TF32,jpeg70,rep3+LDPC,2730,calibrated,69.5
+receiver TF32,jpeg70,rep3+LDPC,2730,confidence,68.5
+receiver TF32,jpeg70,rep3+LDPC,2730,plain 0/1,18.0
+receiver TF32,jpeg70,rep4+LDPC,2048,calibrated,81.0
+receiver TF32,jpeg70,rep4+LDPC,2048,confidence,81.0
+receiver TF32,jpeg70,rep4+LDPC,2048,plain 0/1,54.5
+receiver TF32,jpeg70,rep5+LDPC,1638,calibrated,88.5
+receiver TF32,jpeg70,rep5+LDPC,1638,confidence,88.0
+receiver TF32,jpeg70,rep5+LDPC,1638,plain 0/1,53.5
+receiver TF32,jpeg70,rep6+LDPC,1365,calibrated,93.5
+receiver TF32,jpeg70,rep6+LDPC,1365,confidence,92.5
+receiver TF32,jpeg70,rep6+LDPC,1365,plain 0/1,76.0
+receiver TF32,jpeg70,rep8+LDPC,1024,calibrated,97.0
+receiver TF32,jpeg70,rep8+LDPC,1024,confidence,97.0
+receiver TF32,jpeg70,rep8+LDPC,1024,plain 0/1,86.0
+receiver TF32,png,LDPC 1/3,5461,calibrated,83.0
+receiver TF32,png,LDPC 1/3,5461,confidence,82.5
+receiver TF32,png,LDPC 1/3,5461,plain 0/1,17.5
+receiver TF32,png,LDPC 2/5,6553,calibrated,75.0
+receiver TF32,png,LDPC 2/5,6553,confidence,75.0
+receiver TF32,png,LDPC 2/5,6553,plain 0/1,10.0
+receiver TF32,png,rep1+LDPC,8192,calibrated,46.0
+receiver TF32,png,rep1+LDPC,8192,confidence,46.0
+receiver TF32,png,rep1+LDPC,8192,plain 0/1,0.0
+receiver TF32,png,rep10+LDPC,819,calibrated,100.0
+receiver TF32,png,rep10+LDPC,819,confidence,100.0
+receiver TF32,png,rep10+LDPC,819,plain 0/1,100.0
+receiver TF32,png,rep12+LDPC,682,calibrated,100.0
+receiver TF32,png,rep12+LDPC,682,confidence,100.0
+receiver TF32,png,rep12+LDPC,682,plain 0/1,100.0
+receiver TF32,png,rep16+LDPC,512,calibrated,100.0
+receiver TF32,png,rep16+LDPC,512,confidence,100.0
+receiver TF32,png,rep16+LDPC,512,plain 0/1,100.0
+receiver TF32,png,rep2+LDPC,4096,calibrated,99.0
+receiver TF32,png,rep2+LDPC,4096,confidence,99.0
+receiver TF32,png,rep2+LDPC,4096,plain 0/1,81.0
+receiver TF32,png,rep3+LDPC,2730,calibrated,100.0
+receiver TF32,png,rep3+LDPC,2730,confidence,100.0
+receiver TF32,png,rep3+LDPC,2730,plain 0/1,87.5
+receiver TF32,png,rep4+LDPC,2048,calibrated,100.0
+receiver TF32,png,rep4+LDPC,2048,confidence,100.0
+receiver TF32,png,rep4+LDPC,2048,plain 0/1,100.0
+receiver TF32,png,rep5+LDPC,1638,calibrated,100.0
+receiver TF32,png,rep5+LDPC,1638,confidence,100.0
+receiver TF32,png,rep5+LDPC,1638,plain 0/1,99.5
+receiver TF32,png,rep6+LDPC,1365,calibrated,100.0
+receiver TF32,png,rep6+LDPC,1365,confidence,100.0
+receiver TF32,png,rep6+LDPC,1365,plain 0/1,100.0
+receiver TF32,png,rep8+LDPC,1024,calibrated,100.0
+receiver TF32,png,rep8+LDPC,1024,confidence,100.0
+receiver TF32,png,rep8+LDPC,1024,plain 0/1,100.0
+receiver fp16,jpeg70,LDPC 1/3,5461,calibrated,10.5
+receiver fp16,jpeg70,LDPC 1/3,5461,confidence,10.0
+receiver fp16,jpeg70,LDPC 1/3,5461,plain 0/1,1.0
+receiver fp16,jpeg70,LDPC 2/5,6553,calibrated,8.5
+receiver fp16,jpeg70,LDPC 2/5,6553,confidence,7.5
+receiver fp16,jpeg70,LDPC 2/5,6553,plain 0/1,0.0
+receiver fp16,jpeg70,rep1+LDPC,8192,calibrated,2.0
+receiver fp16,jpeg70,rep1+LDPC,8192,confidence,1.5
+receiver fp16,jpeg70,rep1+LDPC,8192,plain 0/1,0.0
+receiver fp16,jpeg70,rep10+LDPC,819,calibrated,97.5
+receiver fp16,jpeg70,rep10+LDPC,819,confidence,97.5
+receiver fp16,jpeg70,rep10+LDPC,819,plain 0/1,91.5
+receiver fp16,jpeg70,rep12+LDPC,682,calibrated,98.0
+receiver fp16,jpeg70,rep12+LDPC,682,confidence,98.5
+receiver fp16,jpeg70,rep12+LDPC,682,plain 0/1,94.0
+receiver fp16,jpeg70,rep16+LDPC,512,calibrated,99.0
+receiver fp16,jpeg70,rep16+LDPC,512,confidence,99.0
+receiver fp16,jpeg70,rep16+LDPC,512,plain 0/1,97.0
+receiver fp16,jpeg70,rep2+LDPC,4096,calibrated,39.5
+receiver fp16,jpeg70,rep2+LDPC,4096,confidence,38.5
+receiver fp16,jpeg70,rep2+LDPC,4096,plain 0/1,10.5
+receiver fp16,jpeg70,rep3+LDPC,2730,calibrated,69.5
+receiver fp16,jpeg70,rep3+LDPC,2730,confidence,68.5
+receiver fp16,jpeg70,rep3+LDPC,2730,plain 0/1,18.0
+receiver fp16,jpeg70,rep4+LDPC,2048,calibrated,81.0
+receiver fp16,jpeg70,rep4+LDPC,2048,confidence,81.0
+receiver fp16,jpeg70,rep4+LDPC,2048,plain 0/1,53.5
+receiver fp16,jpeg70,rep5+LDPC,1638,calibrated,88.5
+receiver fp16,jpeg70,rep5+LDPC,1638,confidence,88.0
+receiver fp16,jpeg70,rep5+LDPC,1638,plain 0/1,53.5
+receiver fp16,jpeg70,rep6+LDPC,1365,calibrated,93.0
+receiver fp16,jpeg70,rep6+LDPC,1365,confidence,92.5
+receiver fp16,jpeg70,rep6+LDPC,1365,plain 0/1,76.5
+receiver fp16,jpeg70,rep8+LDPC,1024,calibrated,97.0
+receiver fp16,jpeg70,rep8+LDPC,1024,confidence,97.0
+receiver fp16,jpeg70,rep8+LDPC,1024,plain 0/1,86.0
+receiver fp16,png,LDPC 1/3,5461,calibrated,83.0
+receiver fp16,png,LDPC 1/3,5461,confidence,82.5
+receiver fp16,png,LDPC 1/3,5461,plain 0/1,17.0
+receiver fp16,png,LDPC 2/5,6553,calibrated,75.0
+receiver fp16,png,LDPC 2/5,6553,confidence,75.0
+receiver fp16,png,LDPC 2/5,6553,plain 0/1,9.5
+receiver fp16,png,rep1+LDPC,8192,calibrated,46.0
+receiver fp16,png,rep1+LDPC,8192,confidence,46.0
+receiver fp16,png,rep1+LDPC,8192,plain 0/1,0.0
+receiver fp16,png,rep10+LDPC,819,calibrated,100.0
+receiver fp16,png,rep10+LDPC,819,confidence,100.0
+receiver fp16,png,rep10+LDPC,819,plain 0/1,100.0
+receiver fp16,png,rep12+LDPC,682,calibrated,100.0
+receiver fp16,png,rep12+LDPC,682,confidence,100.0
+receiver fp16,png,rep12+LDPC,682,plain 0/1,100.0
+receiver fp16,png,rep16+LDPC,512,calibrated,100.0
+receiver fp16,png,rep16+LDPC,512,confidence,100.0
+receiver fp16,png,rep16+LDPC,512,plain 0/1,100.0
+receiver fp16,png,rep2+LDPC,4096,calibrated,99.0
+receiver fp16,png,rep2+LDPC,4096,confidence,99.0
+receiver fp16,png,rep2+LDPC,4096,plain 0/1,81.0
+receiver fp16,png,rep3+LDPC,2730,calibrated,100.0
+receiver fp16,png,rep3+LDPC,2730,confidence,100.0
+receiver fp16,png,rep3+LDPC,2730,plain 0/1,89.0
+receiver fp16,png,rep4+LDPC,2048,calibrated,100.0
+receiver fp16,png,rep4+LDPC,2048,confidence,100.0
+receiver fp16,png,rep4+LDPC,2048,plain 0/1,100.0
+receiver fp16,png,rep5+LDPC,1638,calibrated,100.0
+receiver fp16,png,rep5+LDPC,1638,confidence,100.0
+receiver fp16,png,rep5+LDPC,1638,plain 0/1,99.5
+receiver fp16,png,rep6+LDPC,1365,calibrated,100.0
+receiver fp16,png,rep6+LDPC,1365,confidence,100.0
+receiver fp16,png,rep6+LDPC,1365,plain 0/1,100.0
+receiver fp16,png,rep8+LDPC,1024,calibrated,100.0
+receiver fp16,png,rep8+LDPC,1024,confidence,100.0
+receiver fp16,png,rep8+LDPC,1024,plain 0/1,100.0
+receiver on CPU,png,LDPC 1/3,5461,calibrated,90.0
+receiver on CPU,png,LDPC 1/3,5461,confidence,90.0
+receiver on CPU,png,LDPC 1/3,5461,plain 0/1,0.0
+receiver on CPU,png,LDPC 2/5,6553,calibrated,70.0
+receiver on CPU,png,LDPC 2/5,6553,confidence,70.0
+receiver on CPU,png,LDPC 2/5,6553,plain 0/1,0.0
+receiver on CPU,png,rep1+LDPC,8192,calibrated,50.0
+receiver on CPU,png,rep1+LDPC,8192,confidence,50.0
+receiver on CPU,png,rep1+LDPC,8192,plain 0/1,0.0
+receiver on CPU,png,rep10+LDPC,819,calibrated,100.0
+receiver on CPU,png,rep10+LDPC,819,confidence,100.0
+receiver on CPU,png,rep10+LDPC,819,plain 0/1,100.0
+receiver on CPU,png,rep12+LDPC,682,calibrated,100.0
+receiver on CPU,png,rep12+LDPC,682,confidence,100.0
+receiver on CPU,png,rep12+LDPC,682,plain 0/1,100.0
+receiver on CPU,png,rep16+LDPC,512,calibrated,100.0
+receiver on CPU,png,rep16+LDPC,512,confidence,100.0
+receiver on CPU,png,rep16+LDPC,512,plain 0/1,100.0
+receiver on CPU,png,rep2+LDPC,4096,calibrated,100.0
+receiver on CPU,png,rep2+LDPC,4096,confidence,100.0
+receiver on CPU,png,rep2+LDPC,4096,plain 0/1,80.0
+receiver on CPU,png,rep3+LDPC,2730,calibrated,100.0
+receiver on CPU,png,rep3+LDPC,2730,confidence,100.0
+receiver on CPU,png,rep3+LDPC,2730,plain 0/1,90.0
+receiver on CPU,png,rep4+LDPC,2048,calibrated,100.0
+receiver on CPU,png,rep4+LDPC,2048,confidence,100.0
+receiver on CPU,png,rep4+LDPC,2048,plain 0/1,100.0
+receiver on CPU,png,rep5+LDPC,1638,calibrated,100.0
+receiver on CPU,png,rep5+LDPC,1638,confidence,100.0
+receiver on CPU,png,rep5+LDPC,1638,plain 0/1,100.0
+receiver on CPU,png,rep6+LDPC,1365,calibrated,100.0
+receiver on CPU,png,rep6+LDPC,1365,confidence,100.0
+receiver on CPU,png,rep6+LDPC,1365,plain 0/1,100.0
+receiver on CPU,png,rep8+LDPC,1024,calibrated,100.0
+receiver on CPU,png,rep8+LDPC,1024,confidence,100.0
+receiver on CPU,png,rep8+LDPC,1024,plain 0/1,100.0
+receiver trailing steps,jpeg70,LDPC 1/3,5461,calibrated,10.5
+receiver trailing steps,jpeg70,LDPC 1/3,5461,confidence,10.0
+receiver trailing steps,jpeg70,LDPC 1/3,5461,plain 0/1,1.0
+receiver trailing steps,jpeg70,LDPC 2/5,6553,calibrated,8.5
+receiver trailing steps,jpeg70,LDPC 2/5,6553,confidence,7.5
+receiver trailing steps,jpeg70,LDPC 2/5,6553,plain 0/1,0.0
+receiver trailing steps,jpeg70,rep1+LDPC,8192,calibrated,2.0
+receiver trailing steps,jpeg70,rep1+LDPC,8192,confidence,1.5
+receiver trailing steps,jpeg70,rep1+LDPC,8192,plain 0/1,0.0
+receiver trailing steps,jpeg70,rep10+LDPC,819,calibrated,97.5
+receiver trailing steps,jpeg70,rep10+LDPC,819,confidence,97.5
+receiver trailing steps,jpeg70,rep10+LDPC,819,plain 0/1,92.0
+receiver trailing steps,jpeg70,rep12+LDPC,682,calibrated,98.0
+receiver trailing steps,jpeg70,rep12+LDPC,682,confidence,98.5
+receiver trailing steps,jpeg70,rep12+LDPC,682,plain 0/1,94.5
+receiver trailing steps,jpeg70,rep16+LDPC,512,calibrated,99.0
+receiver trailing steps,jpeg70,rep16+LDPC,512,confidence,99.0
+receiver trailing steps,jpeg70,rep16+LDPC,512,plain 0/1,97.0
+receiver trailing steps,jpeg70,rep2+LDPC,4096,calibrated,39.0
+receiver trailing steps,jpeg70,rep2+LDPC,4096,confidence,38.0
+receiver trailing steps,jpeg70,rep2+LDPC,4096,plain 0/1,10.0
+receiver trailing steps,jpeg70,rep3+LDPC,2730,calibrated,69.0
+receiver trailing steps,jpeg70,rep3+LDPC,2730,confidence,68.5
+receiver trailing steps,jpeg70,rep3+LDPC,2730,plain 0/1,17.5
+receiver trailing steps,jpeg70,rep4+LDPC,2048,calibrated,81.0
+receiver trailing steps,jpeg70,rep4+LDPC,2048,confidence,80.5
+receiver trailing steps,jpeg70,rep4+LDPC,2048,plain 0/1,53.5
+receiver trailing steps,jpeg70,rep5+LDPC,1638,calibrated,88.0
+receiver trailing steps,jpeg70,rep5+LDPC,1638,confidence,88.0
+receiver trailing steps,jpeg70,rep5+LDPC,1638,plain 0/1,53.5
+receiver trailing steps,jpeg70,rep6+LDPC,1365,calibrated,93.0
+receiver trailing steps,jpeg70,rep6+LDPC,1365,confidence,92.5
+receiver trailing steps,jpeg70,rep6+LDPC,1365,plain 0/1,76.5
+receiver trailing steps,jpeg70,rep8+LDPC,1024,calibrated,97.0
+receiver trailing steps,jpeg70,rep8+LDPC,1024,confidence,97.0
+receiver trailing steps,jpeg70,rep8+LDPC,1024,plain 0/1,85.5
+receiver trailing steps,png,LDPC 1/3,5461,calibrated,82.0
+receiver trailing steps,png,LDPC 1/3,5461,confidence,82.0
+receiver trailing steps,png,LDPC 1/3,5461,plain 0/1,17.5
+receiver trailing steps,png,LDPC 2/5,6553,calibrated,74.5
+receiver trailing steps,png,LDPC 2/5,6553,confidence,73.5
+receiver trailing steps,png,LDPC 2/5,6553,plain 0/1,7.5
+receiver trailing steps,png,rep1+LDPC,8192,calibrated,46.0
+receiver trailing steps,png,rep1+LDPC,8192,confidence,44.5
+receiver trailing steps,png,rep1+LDPC,8192,plain 0/1,0.0
+receiver trailing steps,png,rep10+LDPC,819,calibrated,100.0
+receiver trailing steps,png,rep10+LDPC,819,confidence,100.0
+receiver trailing steps,png,rep10+LDPC,819,plain 0/1,100.0
+receiver trailing steps,png,rep12+LDPC,682,calibrated,100.0
+receiver trailing steps,png,rep12+LDPC,682,confidence,100.0
+receiver trailing steps,png,rep12+LDPC,682,plain 0/1,100.0
+receiver trailing steps,png,rep16+LDPC,512,calibrated,100.0
+receiver trailing steps,png,rep16+LDPC,512,confidence,100.0
+receiver trailing steps,png,rep16+LDPC,512,plain 0/1,100.0
+receiver trailing steps,png,rep2+LDPC,4096,calibrated,99.0
+receiver trailing steps,png,rep2+LDPC,4096,confidence,99.0
+receiver trailing steps,png,rep2+LDPC,4096,plain 0/1,79.0
+receiver trailing steps,png,rep3+LDPC,2730,calibrated,100.0
+receiver trailing steps,png,rep3+LDPC,2730,confidence,100.0
+receiver trailing steps,png,rep3+LDPC,2730,plain 0/1,87.5
+receiver trailing steps,png,rep4+LDPC,2048,calibrated,100.0
+receiver trailing steps,png,rep4+LDPC,2048,confidence,100.0
+receiver trailing steps,png,rep4+LDPC,2048,plain 0/1,100.0
+receiver trailing steps,png,rep5+LDPC,1638,calibrated,100.0
+receiver trailing steps,png,rep5+LDPC,1638,confidence,100.0
+receiver trailing steps,png,rep5+LDPC,1638,plain 0/1,99.5
+receiver trailing steps,png,rep6+LDPC,1365,calibrated,100.0
+receiver trailing steps,png,rep6+LDPC,1365,confidence,100.0
+receiver trailing steps,png,rep6+LDPC,1365,plain 0/1,100.0
+receiver trailing steps,png,rep8+LDPC,1024,calibrated,100.0
+receiver trailing steps,png,rep8+LDPC,1024,confidence,100.0
+receiver trailing steps,png,rep8+LDPC,1024,plain 0/1,100.0
+reference,jpeg70,LDPC 1/3,5461,calibrated,10.5
+reference,jpeg70,LDPC 1/3,5461,confidence,10.0
+reference,jpeg70,LDPC 1/3,5461,plain 0/1,1.0
+reference,jpeg70,LDPC 2/5,6553,calibrated,8.5
+reference,jpeg70,LDPC 2/5,6553,confidence,7.5
+reference,jpeg70,LDPC 2/5,6553,plain 0/1,0.0
+reference,jpeg70,rep1+LDPC,8192,calibrated,2.0
+reference,jpeg70,rep1+LDPC,8192,confidence,1.5
+reference,jpeg70,rep1+LDPC,8192,plain 0/1,0.0
+reference,jpeg70,rep10+LDPC,819,calibrated,97.5
+reference,jpeg70,rep10+LDPC,819,confidence,97.5
+reference,jpeg70,rep10+LDPC,819,plain 0/1,92.5
+reference,jpeg70,rep12+LDPC,682,calibrated,98.0
+reference,jpeg70,rep12+LDPC,682,confidence,98.5
+reference,jpeg70,rep12+LDPC,682,plain 0/1,94.5
+reference,jpeg70,rep16+LDPC,512,calibrated,99.0
+reference,jpeg70,rep16+LDPC,512,confidence,99.0
+reference,jpeg70,rep16+LDPC,512,plain 0/1,97.0
+reference,jpeg70,rep2+LDPC,4096,calibrated,39.0
+reference,jpeg70,rep2+LDPC,4096,confidence,38.5
+reference,jpeg70,rep2+LDPC,4096,plain 0/1,10.5
+reference,jpeg70,rep3+LDPC,2730,calibrated,69.5
+reference,jpeg70,rep3+LDPC,2730,confidence,68.5
+reference,jpeg70,rep3+LDPC,2730,plain 0/1,18.5
+reference,jpeg70,rep4+LDPC,2048,calibrated,81.0
+reference,jpeg70,rep4+LDPC,2048,confidence,80.5
+reference,jpeg70,rep4+LDPC,2048,plain 0/1,55.0
+reference,jpeg70,rep5+LDPC,1638,calibrated,88.5
+reference,jpeg70,rep5+LDPC,1638,confidence,88.0
+reference,jpeg70,rep5+LDPC,1638,plain 0/1,53.5
+reference,jpeg70,rep6+LDPC,1365,calibrated,93.0
+reference,jpeg70,rep6+LDPC,1365,confidence,92.5
+reference,jpeg70,rep6+LDPC,1365,plain 0/1,76.0
+reference,jpeg70,rep8+LDPC,1024,calibrated,97.0
+reference,jpeg70,rep8+LDPC,1024,confidence,97.0
+reference,jpeg70,rep8+LDPC,1024,plain 0/1,86.0
+reference,png,LDPC 1/3,5461,calibrated,83.0
+reference,png,LDPC 1/3,5461,confidence,82.5
+reference,png,LDPC 1/3,5461,plain 0/1,17.5
+reference,png,LDPC 2/5,6553,calibrated,75.0
+reference,png,LDPC 2/5,6553,confidence,75.0
+reference,png,LDPC 2/5,6553,plain 0/1,10.0
+reference,png,rep1+LDPC,8192,calibrated,46.0
+reference,png,rep1+LDPC,8192,confidence,46.0
+reference,png,rep1+LDPC,8192,plain 0/1,0.0
+reference,png,rep10+LDPC,819,calibrated,100.0
+reference,png,rep10+LDPC,819,confidence,100.0
+reference,png,rep10+LDPC,819,plain 0/1,100.0
+reference,png,rep12+LDPC,682,calibrated,100.0
+reference,png,rep12+LDPC,682,confidence,100.0
+reference,png,rep12+LDPC,682,plain 0/1,100.0
+reference,png,rep16+LDPC,512,calibrated,100.0
+reference,png,rep16+LDPC,512,confidence,100.0
+reference,png,rep16+LDPC,512,plain 0/1,100.0
+reference,png,rep2+LDPC,4096,calibrated,99.0
+reference,png,rep2+LDPC,4096,confidence,99.0
+reference,png,rep2+LDPC,4096,plain 0/1,81.0
+reference,png,rep3+LDPC,2730,calibrated,100.0
+reference,png,rep3+LDPC,2730,confidence,100.0
+reference,png,rep3+LDPC,2730,plain 0/1,87.5
+reference,png,rep4+LDPC,2048,calibrated,100.0
+reference,png,rep4+LDPC,2048,confidence,100.0
+reference,png,rep4+LDPC,2048,plain 0/1,100.0
+reference,png,rep5+LDPC,1638,calibrated,100.0
+reference,png,rep5+LDPC,1638,confidence,100.0
+reference,png,rep5+LDPC,1638,plain 0/1,99.5
+reference,png,rep6+LDPC,1365,calibrated,100.0
+reference,png,rep6+LDPC,1365,confidence,100.0
+reference,png,rep6+LDPC,1365,plain 0/1,100.0
+reference,png,rep8+LDPC,1024,calibrated,100.0
+reference,png,rep8+LDPC,1024,confidence,100.0
+reference,png,rep8+LDPC,1024,plain 0/1,100.0
+sender fp16,jpeg70,LDPC 1/3,5461,calibrated,9.0
+sender fp16,jpeg70,LDPC 1/3,5461,confidence,9.5
+sender fp16,jpeg70,LDPC 1/3,5461,plain 0/1,1.0
+sender fp16,jpeg70,LDPC 2/5,6553,calibrated,8.5
+sender fp16,jpeg70,LDPC 2/5,6553,confidence,7.0
+sender fp16,jpeg70,LDPC 2/5,6553,plain 0/1,0.0
+sender fp16,jpeg70,rep1+LDPC,8192,calibrated,2.0
+sender fp16,jpeg70,rep1+LDPC,8192,confidence,2.0
+sender fp16,jpeg70,rep1+LDPC,8192,plain 0/1,0.0
+sender fp16,jpeg70,rep10+LDPC,819,calibrated,97.5
+sender fp16,jpeg70,rep10+LDPC,819,confidence,97.5
+sender fp16,jpeg70,rep10+LDPC,819,plain 0/1,91.5
+sender fp16,jpeg70,rep12+LDPC,682,calibrated,99.0
+sender fp16,jpeg70,rep12+LDPC,682,confidence,99.0
+sender fp16,jpeg70,rep12+LDPC,682,plain 0/1,94.0
+sender fp16,jpeg70,rep16+LDPC,512,calibrated,99.0
+sender fp16,jpeg70,rep16+LDPC,512,confidence,99.0
+sender fp16,jpeg70,rep16+LDPC,512,plain 0/1,96.0
+sender fp16,jpeg70,rep2+LDPC,4096,calibrated,39.0
+sender fp16,jpeg70,rep2+LDPC,4096,confidence,38.5
+sender fp16,jpeg70,rep2+LDPC,4096,plain 0/1,10.5
+sender fp16,jpeg70,rep3+LDPC,2730,calibrated,70.0
+sender fp16,jpeg70,rep3+LDPC,2730,confidence,68.5
+sender fp16,jpeg70,rep3+LDPC,2730,plain 0/1,15.0
+sender fp16,jpeg70,rep4+LDPC,2048,calibrated,81.5
+sender fp16,jpeg70,rep4+LDPC,2048,confidence,80.5
+sender fp16,jpeg70,rep4+LDPC,2048,plain 0/1,54.0
+sender fp16,jpeg70,rep5+LDPC,1638,calibrated,87.0
+sender fp16,jpeg70,rep5+LDPC,1638,confidence,87.0
+sender fp16,jpeg70,rep5+LDPC,1638,plain 0/1,52.0
+sender fp16,jpeg70,rep6+LDPC,1365,calibrated,93.5
+sender fp16,jpeg70,rep6+LDPC,1365,confidence,93.0
+sender fp16,jpeg70,rep6+LDPC,1365,plain 0/1,76.5
+sender fp16,jpeg70,rep8+LDPC,1024,calibrated,97.0
+sender fp16,jpeg70,rep8+LDPC,1024,confidence,97.0
+sender fp16,jpeg70,rep8+LDPC,1024,plain 0/1,87.0
+sender fp16,png,LDPC 1/3,5461,calibrated,84.0
+sender fp16,png,LDPC 1/3,5461,confidence,83.0
+sender fp16,png,LDPC 1/3,5461,plain 0/1,17.0
+sender fp16,png,LDPC 2/5,6553,calibrated,75.0
+sender fp16,png,LDPC 2/5,6553,confidence,73.5
+sender fp16,png,LDPC 2/5,6553,plain 0/1,8.0
+sender fp16,png,rep1+LDPC,8192,calibrated,46.0
+sender fp16,png,rep1+LDPC,8192,confidence,44.5
+sender fp16,png,rep1+LDPC,8192,plain 0/1,0.5
+sender fp16,png,rep10+LDPC,819,calibrated,100.0
+sender fp16,png,rep10+LDPC,819,confidence,100.0
+sender fp16,png,rep10+LDPC,819,plain 0/1,100.0
+sender fp16,png,rep12+LDPC,682,calibrated,100.0
+sender fp16,png,rep12+LDPC,682,confidence,100.0
+sender fp16,png,rep12+LDPC,682,plain 0/1,100.0
+sender fp16,png,rep16+LDPC,512,calibrated,100.0
+sender fp16,png,rep16+LDPC,512,confidence,100.0
+sender fp16,png,rep16+LDPC,512,plain 0/1,100.0
+sender fp16,png,rep2+LDPC,4096,calibrated,100.0
+sender fp16,png,rep2+LDPC,4096,confidence,100.0
+sender fp16,png,rep2+LDPC,4096,plain 0/1,80.5
+sender fp16,png,rep3+LDPC,2730,calibrated,100.0
+sender fp16,png,rep3+LDPC,2730,confidence,100.0
+sender fp16,png,rep3+LDPC,2730,plain 0/1,87.5
+sender fp16,png,rep4+LDPC,2048,calibrated,100.0
+sender fp16,png,rep4+LDPC,2048,confidence,100.0
+sender fp16,png,rep4+LDPC,2048,plain 0/1,100.0
+sender fp16,png,rep5+LDPC,1638,calibrated,100.0
+sender fp16,png,rep5+LDPC,1638,confidence,100.0
+sender fp16,png,rep5+LDPC,1638,plain 0/1,100.0
+sender fp16,png,rep6+LDPC,1365,calibrated,100.0
+sender fp16,png,rep6+LDPC,1365,confidence,100.0
+sender fp16,png,rep6+LDPC,1365,plain 0/1,100.0
+sender fp16,png,rep8+LDPC,1024,calibrated,100.0
+sender fp16,png,rep8+LDPC,1024,confidence,100.0
+sender fp16,png,rep8+LDPC,1024,plain 0/1,100.0

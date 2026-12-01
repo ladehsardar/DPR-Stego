@@ -1,0 +1,72 @@
+{
+  "config": {
+    "model_id": "sd2-community/stable-diffusion-2-1-base",
+    "n_images": 10,
+    "height": 512,
+    "width": 512,
+    "num_steps": 50,
+    "guidance_scale": 7.5,
+    "seed": 4040,
+    "key_label": "DPR-Stego Phase 4 tuning key",
+    "channels": [
+      "png",
+      "jpeg70"
+    ],
+    "inversion_variants": {
+      "standard g1": {
+        "guidance": 1.0,
+        "fixed_point_iters": 0
+      },
+      "standard g7.5": {
+        "guidance": 7.5,
+        "fixed_point_iters": 0
+      },
+      "fixed-point g1 x3": {
+        "guidance": 1.0,
+        "fixed_point_iters": 3
+      },
+      "fixed-point g7.5 x2": {
+        "guidance": 7.5,
+        "fixed_point_iters": 2
+      },
+      "fixed-point g7.5 x5": {
+        "guidance": 7.5,
+        "fixed_point_iters": 5
+      }
+    },
+    "refine_lrs": [
+      0.003,
+      0.01,
+      0.03
+    ],
+    "refine_steps": 100,
+    "refine_checkpoints": [
+      0,
+      10,
+      25,
+      50,
+      100
+    ],
+    "refine_tf32": true,
+    "main_code": [
+      4,
+      true
+    ],
+    "allow_cpu": false
+  },
+  "environment": {
+    "python": "3.12.3",
+    "os": "Linux-6.8.0-142-generic-x86_64-with-glibc2.39",
+    "torch": "2.14.1+cu126",
+    "cuda": "12.6",
+    "cudnn": 91002,
+    "diffusers": "0.43.0",
+    "transformers": "5.23.0",
+    "device": "NVIDIA GeForce RTX 4090",
+    "gpu_memory_gb": 23.5,
+    "tf32": false,
+    "dtype": "float32"
+  },
+  "best_variant": "standard g7.5",
+  "best_lr": 0.03
+}

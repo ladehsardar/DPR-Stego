@@ -1,0 +1,35 @@
+DPR-Stego Phase 6, step 1: can a warden tell stego images from ordinary generated ones?
+2000 covers, 2000 stego images, 1000 control images | device NVIDIA GeForce RTX 4090
+Stego: rep1+LDPC (8192 message bits per image), encrypted, distribution-preserving mapping
+Control: same, but the 20% of noise values nearest zero are never used (not distribution-preserving)
+Warden (NS-DSer style): empty prompt, 20-step backwards run, 10 statistics, 10-fold cross-validation
+
+1. Detection accuracy (50% = guessing), with 95% interval
+                            cover vs stego      cover vs control
+FLD ensemble (NS-DSer)  50.6% [49.1, 52.2]  100.0% [99.8, 100.0]
+logistic regression     50.1% [48.6, 51.7]  100.0% [99.8, 100.0]
+25 nearest neighbours   51.0% [49.4, 52.5]  100.0% [99.8, 100.0]
+
+2. The starting noise itself against the standard normal distribution (first 200 images of each kind)
+   cover    3,276,800 values: mean -0.0014, std 1.0000, Kolmogorov-Smirnov p = 0.0814
+   stego    3,276,800 values: mean -0.0004, std 0.9987, Kolmogorov-Smirnov p = 0.303
+   control  3,276,800 values: mean +0.0001, std 1.1160, Kolmogorov-Smirnov p = 0
+
+3. The warden's 10 statistics: averages, and two-sample Kolmogorov-Smirnov p-values against the covers
+                 mean cover mean stego mean control KS p, cover vs stego KS p, cover vs control
+feature                                                                                        
+mean (noise)        0.00388    0.00375      0.00606                0.935               5.92e-15
+variance (noise)    0.88620    0.88672      1.10639                0.413                      0
+skewness (noise)    0.00428    0.00378     -0.00732                0.586               1.78e-47
+kurtosis (noise)    0.14971    0.15305     -0.51816                0.257                      0
+IQR (noise)         1.24821    1.24780      1.59171                0.692                      0
+mean (DCT)         -0.00042   -0.00061     -0.00010                 0.46                  0.288
+variance (DCT)      0.88628    0.88679      1.10644                0.391                      0
+skewness (DCT)      0.00042    0.00074      0.00097                0.391                  0.479
+kurtosis (DCT)      0.06232    0.06174      0.01444                0.884              3.37e-106
+IQR (DCT)           1.26253    1.26295      1.41714                0.692                      0
+
+4. Share of starting-noise signs the warden's backwards run gets right (how readable the noise is)
+       cover   stego  control
+mean  0.8544  0.8539   0.9504
+std   0.0294  0.0301   0.0154

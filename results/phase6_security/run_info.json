@@ -1,0 +1,59 @@
+{
+  "config": {
+    "model_id": "sd2-community/stable-diffusion-2-1-base",
+    "n_pairs": 2000,
+    "n_control": 1000,
+    "height": 512,
+    "width": 512,
+    "num_steps": 50,
+    "guidance_scale": 7.5,
+    "seed": 6060,
+    "key_label": "DPR-Stego Phase 6 security key",
+    "code": [
+      1,
+      true
+    ],
+    "control_gap": 0.2,
+    "warden_steps": 20,
+    "folds": 10,
+    "save_images": true,
+    "batch_size": 4,
+    "attention_slicing": false,
+    "allow_cpu": false
+  },
+  "environment": {
+    "python": "3.12.3",
+    "os": "Linux-6.8.0-142-generic-x86_64-with-glibc2.39",
+    "torch": "2.14.1+cu126",
+    "cuda": "12.6",
+    "cudnn": 91002,
+    "diffusers": "0.43.0",
+    "transformers": "5.23.0",
+    "device": "NVIDIA GeForce RTX 4090",
+    "gpu_memory_gb": 23.5,
+    "tf32": false,
+    "dtype": "float32"
+  },
+  "code": "rep1+LDPC",
+  "message_bits": 8192,
+  "noise_ks": {
+    "cover": [
+      3276800,
+      -0.0014297713002715373,
+      0.99996012477919,
+      0.08143741646002467
+    ],
+    "stego": [
+      3276800,
+      -0.00042581067559499156,
+      0.9987005030100621,
+      0.3031344056510894
+    ],
+    "control": [
+      3276800,
+      0.00014062570378641997,
+      1.1160246898924602,
+      0.0
+    ]
+  }
+}

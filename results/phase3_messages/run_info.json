@@ -1,0 +1,138 @@
+{
+  "config": {
+    "model_id": "sd2-community/stable-diffusion-2-1-base",
+    "n_images": 200,
+    "height": 512,
+    "width": 512,
+    "num_steps": 50,
+    "guidance_scale": 7.5,
+    "inversion_guidance": 1.0,
+    "batch_size": 4,
+    "attention_slicing": false,
+    "seed": 3030,
+    "key_label": "DPR-Stego Phase 3 experiment key",
+    "jpeg_qualities": [
+      90,
+      70,
+      50
+    ],
+    "codes": [
+      [
+        64,
+        false
+      ],
+      [
+        32,
+        false
+      ],
+      [
+        16,
+        false
+      ],
+      [
+        16,
+        true
+      ],
+      [
+        8,
+        true
+      ],
+      [
+        4,
+        true
+      ],
+      [
+        2,
+        true
+      ],
+      [
+        1,
+        true
+      ]
+    ],
+    "main_code": [
+      4,
+      true
+    ],
+    "ldpc_seed": 0,
+    "ldpc_max_iter": 100,
+    "ldpc_alpha": 0.8,
+    "n_examples_to_save": 8,
+    "allow_cpu": false
+  },
+  "environment": {
+    "python": "3.12.3",
+    "os": "Linux-6.8.0-142-generic-x86_64-with-glibc2.39",
+    "torch": "2.14.1+cu126",
+    "cuda": "12.6",
+    "cudnn": 91002,
+    "diffusers": "0.43.0",
+    "transformers": "5.23.0",
+    "device": "NVIDIA GeForce RTX 4090",
+    "gpu_memory_gb": 23.5,
+    "tf32": false,
+    "dtype": "float32"
+  },
+  "timing_seconds": {
+    "generate_per_image": 2.4545823884010316,
+    "invert_per_image_per_channel": 1.3307862466573714,
+    "decoding_total": 123.99806594848633
+  },
+  "noise_check": {
+    "mean": 0.0006866359801927444,
+    "std": 0.999536896689122,
+    "share_positive": 0.5004843139648437,
+    "ks_p": 0.2602430280654384,
+    "n_values": 3276800
+  },
+  "codes": [
+    {
+      "name": "rep64",
+      "message_bits": 256,
+      "repetition": 64,
+      "ldpc": false
+    },
+    {
+      "name": "rep32",
+      "message_bits": 512,
+      "repetition": 32,
+      "ldpc": false
+    },
+    {
+      "name": "rep16",
+      "message_bits": 1024,
+      "repetition": 16,
+      "ldpc": false
+    },
+    {
+      "name": "rep16+LDPC",
+      "message_bits": 512,
+      "repetition": 16,
+      "ldpc": true
+    },
+    {
+      "name": "rep8+LDPC",
+      "message_bits": 1024,
+      "repetition": 8,
+      "ldpc": true
+    },
+    {
+      "name": "rep4+LDPC",
+      "message_bits": 2048,
+      "repetition": 4,
+      "ldpc": true
+    },
+    {
+      "name": "rep2+LDPC",
+      "message_bits": 4096,
+      "repetition": 2,
+      "ldpc": true
+    },
+    {
+      "name": "rep1+LDPC",
+      "message_bits": 8192,
+      "repetition": 1,
+      "ldpc": true
+    }
+  ]
+}

@@ -1,0 +1,174 @@
+DPR-Stego Phase 5, step 2: choosing the receiver with the code's own check
+200 images | 8 channels | decoding took 3.9 min on 32 CPU process(es)
+Receivers (all with calibrated decoding; tables per kind of file: jpeg50, jpeg70, jpeg90, png file, resized):
+  A standard   standard receiver only (about 2 s per image)
+  B improved   png = clean-up + exact, jpeg90 = clean-up, jpeg70 = clean-up, jpeg50 = clean-up, resize50 = clean-up, noise5 = clean-up, blur3 = clean-up, median3 = clean-up (about 40-52 s)
+  C selection  standard, then clean-up, then exact (saved for PNG and JPEG only); at each stage calibrated,
+               then confidence decoding; the first message that passes the LDPC check is accepted
+
+1. Wrong messages that pass the LDPC check (undetected errors)
+   all decodes: 2 wrong among 75,388 that passed the check (100,800 decodes)
+   selection (C): 1 wrong among 20,000 messages
+
+2. Largest message with at least 95% success (bits per image)
+          A standard  B improved  C selection
+channel                                      
+png             4096       10240        10240
+jpeg90          2048        2730         2730
+jpeg70          1024        1365         1365
+jpeg50           682         819          819
+resize50        2048        2730         2730
+noise5             0         512          512
+blur3           2730        2730         2730
+median3         2730        1638         2730
+
+3. Largest message with at least 99% success (bits per image)
+          A standard  B improved  C selection
+channel                                      
+png             4096        8192         8192
+jpeg90          1638        2048         2048
+jpeg70           512         512          512
+jpeg50             0           0            0
+resize50        1638        2048         2048
+noise5             0           0            0
+blur3           2730        2048         2730
+median3         1638        1024         1638
+
+4. Where selection (C) stopped (% of all messages, all sizes)
+C stage   standard  clean-up  exact  none
+channel                                  
+png           70.2      17.5    9.7   2.7
+jpeg90        78.9      11.0    2.0   8.1
+jpeg70        65.2       9.8    0.8  24.3
+jpeg50        55.8       8.4    0.5  35.3
+resize50      75.0      16.0    0.0   9.0
+noise5        44.6      11.5    0.0  43.9
+blur3         85.3       2.0    0.0  12.7
+median3       78.9       1.4    0.0  19.8
+
+5. Message success rate (%) per channel; C seconds = average receiver time with selection;
+   C vs B = paired difference in points (exact McNemar p-value)
+
+   PNG
+                    A standard  B improved  C selection  C seconds          C vs B
+512 (rep16+LDPC)         100.0       100.0        100.0        2.0  +0.0 (p=1.000)
+682 (rep12+LDPC)         100.0       100.0        100.0        2.0  +0.0 (p=1.000)
+819 (rep10+LDPC)         100.0       100.0        100.0        2.0  +0.0 (p=1.000)
+1024 (rep8+LDPC)         100.0       100.0        100.0        2.0  +0.0 (p=1.000)
+1365 (rep6+LDPC)         100.0       100.0        100.0        2.0  +0.0 (p=1.000)
+1638 (rep5+LDPC)         100.0       100.0        100.0        2.0  +0.0 (p=1.000)
+2048 (rep4+LDPC)         100.0       100.0        100.0        2.0  +0.0 (p=1.000)
+2730 (rep3+LDPC)         100.0       100.0        100.0        2.0  +0.0 (p=1.000)
+4096 (rep2+LDPC)          99.0       100.0        100.0        2.4  +0.0 (p=1.000)
+5461 (LDPC 1/3)           83.5       100.0         99.5       10.4  -0.5 (p=1.000)
+6553 (LDPC 2/5)           74.5       100.0         99.0       12.6  -1.0 (p=0.500)
+8192 (rep1+LDPC)          46.0        99.5         99.0       23.9  -0.5 (p=1.000)
+9216 (LDPC 9/16)          20.5        97.5         97.5       34.8  +0.0 (p=1.000)
+10240 (LDPC 5/8)           2.5        95.5         95.5       44.5  +0.0 (p=1.000)
+11264 (LDPC 11/16)         0.0        89.0         89.5       49.0  +0.5 (p=1.000)
+12288 (LDPC 3/4)           0.0        77.5         77.5       53.0  +0.0 (p=1.000)
+
+   JPEG 90
+                  A standard  B improved  C selection  C seconds           C vs B
+512 (rep16+LDPC)       100.0       100.0        100.0        2.0   +0.0 (p=1.000)
+682 (rep12+LDPC)       100.0       100.0        100.0        2.0   +0.0 (p=1.000)
+819 (rep10+LDPC)       100.0       100.0        100.0        2.0   +0.0 (p=1.000)
+1024 (rep8+LDPC)       100.0       100.0        100.0        2.0   +0.0 (p=1.000)
+1365 (rep6+LDPC)        99.5       100.0        100.0        2.2   +0.0 (p=1.000)
+1638 (rep5+LDPC)        99.5       100.0        100.0        2.2   +0.0 (p=1.000)
+2048 (rep4+LDPC)        98.0        99.0         99.5        2.9   +0.5 (p=1.000)
+2730 (rep3+LDPC)        92.5        98.0         98.0        5.2   +0.0 (p=1.000)
+4096 (rep2+LDPC)        79.0        89.0         91.0       11.5   +2.0 (p=0.125)
+5461 (LDPC 1/3)         44.0        74.0         76.0       29.4   +2.0 (p=0.344)
+6553 (LDPC 2/5)         31.5        71.5         75.0       34.1   +3.5 (p=0.016)
+8192 (rep1+LDPC)        10.0        50.0         63.0       44.2  +13.0 (p=0.000)
+
+   JPEG 70
+                  A standard  B improved  C selection  C seconds          C vs B
+512 (rep16+LDPC)        99.0        99.5         99.5        2.5  +0.0 (p=1.000)
+682 (rep12+LDPC)        98.0        98.5         98.5        2.8  +0.0 (p=1.000)
+819 (rep10+LDPC)        97.5        98.0         98.0        3.2  +0.0 (p=1.000)
+1024 (rep8+LDPC)        97.0        97.5         97.5        3.5  +0.0 (p=1.000)
+1365 (rep6+LDPC)        93.5        96.5         96.5        4.8  +0.0 (p=1.000)
+1638 (rep5+LDPC)        88.5        93.0         94.0        7.4  +1.0 (p=0.500)
+2048 (rep4+LDPC)        81.0        88.0         88.0       11.0  +0.0 (p=1.000)
+2730 (rep3+LDPC)        69.5        81.0         82.0       16.5  +1.0 (p=0.500)
+4096 (rep2+LDPC)        39.0        64.0         65.0       30.7  +1.0 (p=0.500)
+5461 (LDPC 1/3)         10.5        37.0         35.5       46.3  -1.5 (p=0.250)
+6553 (LDPC 2/5)          8.5        33.0         33.0       47.2  +0.0 (p=1.000)
+8192 (rep1+LDPC)         2.0        17.5         21.0       51.1  +3.5 (p=0.016)
+
+   JPEG 50
+                  A standard  B improved  C selection  C seconds          C vs B
+512 (rep16+LDPC)        98.0        98.0         98.0        3.0  +0.0 (p=1.000)
+682 (rep12+LDPC)        96.5        98.0         98.0        3.6  +0.0 (p=1.000)
+819 (rep10+LDPC)        94.5        96.5         96.5        4.2  +0.0 (p=1.000)
+1024 (rep8+LDPC)        89.5        94.5         94.5        6.9  +0.0 (p=1.000)
+1365 (rep6+LDPC)        81.5        85.5         85.0       10.8  -0.5 (p=1.000)
+1638 (rep5+LDPC)        74.5        81.5         81.5       14.4  +0.0 (p=1.000)
+2048 (rep4+LDPC)        65.5        75.0         75.5       18.4  +0.5 (p=1.000)
+2730 (rep3+LDPC)        43.5        64.0         65.0       29.1  +1.0 (p=0.500)
+4096 (rep2+LDPC)        17.5        39.0         39.0       42.3  +0.0 (p=1.000)
+5461 (LDPC 1/3)          4.0        19.5         18.5       50.8  -1.0 (p=0.625)
+6553 (LDPC 2/5)          2.5        16.0         16.5       51.3  +0.5 (p=1.000)
+8192 (rep1+LDPC)         1.0         7.5          8.5       52.7  +1.0 (p=0.500)
+
+   Resize to 50%
+                  A standard  B improved  C selection  C seconds          C vs B
+512 (rep16+LDPC)       100.0       100.0        100.0        2.0  +0.0 (p=1.000)
+682 (rep12+LDPC)       100.0       100.0        100.0        2.0  +0.0 (p=1.000)
+819 (rep10+LDPC)       100.0       100.0        100.0        2.0  +0.0 (p=1.000)
+1024 (rep8+LDPC)       100.0       100.0        100.0        2.0  +0.0 (p=1.000)
+1365 (rep6+LDPC)       100.0       100.0        100.0        2.0  +0.0 (p=1.000)
+1638 (rep5+LDPC)        99.5       100.0        100.0        2.2  +0.0 (p=1.000)
+2048 (rep4+LDPC)        97.5        99.5         99.5        2.8  +0.0 (p=1.000)
+2730 (rep3+LDPC)        91.0        98.0         97.5        5.4  -0.5 (p=1.000)
+4096 (rep2+LDPC)        71.0        91.5         91.5       13.6  +0.0 (p=1.000)
+5461 (LDPC 1/3)         23.5        77.5         75.5       33.2  -2.0 (p=0.125)
+6553 (LDPC 2/5)         16.5        74.5         72.5       36.0  -2.0 (p=0.125)
+8192 (rep1+LDPC)         3.0        55.5         55.0       40.6  -0.5 (p=1.000)
+
+   Gaussian noise 0.05
+                  A standard  B improved  C selection  C seconds          C vs B
+512 (rep16+LDPC)        93.0        95.5         96.0        4.8  +0.5 (p=1.000)
+682 (rep12+LDPC)        89.0        93.0         93.5        6.4  +0.5 (p=1.000)
+819 (rep10+LDPC)        84.0        89.0         89.0        8.4  +0.0 (p=1.000)
+1024 (rep8+LDPC)        75.0        85.0         85.0       12.2  +0.0 (p=1.000)
+1365 (rep6+LDPC)        64.5        77.0         77.0       16.2  +0.0 (p=1.000)
+1638 (rep5+LDPC)        55.5        67.0         67.0       19.8  +0.0 (p=1.000)
+2048 (rep4+LDPC)        39.0        61.5         61.0       26.2  -0.5 (p=1.000)
+2730 (rep3+LDPC)        24.5        51.0         51.0       32.0  +0.0 (p=1.000)
+4096 (rep2+LDPC)         5.5        29.0         29.0       39.8  +0.0 (p=1.000)
+5461 (LDPC 1/3)          2.5        12.0         10.0       41.0  -2.0 (p=0.125)
+6553 (LDPC 2/5)          2.0         9.5          9.0       41.2  -0.5 (p=1.000)
+8192 (rep1+LDPC)         0.5         5.5          5.5       41.8  +0.0 (p=1.000)
+
+   Gaussian blur 3x3
+                  A standard  B improved  C selection  C seconds          C vs B
+512 (rep16+LDPC)       100.0       100.0        100.0        2.0  +0.0 (p=1.000)
+682 (rep12+LDPC)       100.0       100.0        100.0        2.0  +0.0 (p=1.000)
+819 (rep10+LDPC)       100.0       100.0        100.0        2.0  +0.0 (p=1.000)
+1024 (rep8+LDPC)       100.0       100.0        100.0        2.0  +0.0 (p=1.000)
+1365 (rep6+LDPC)       100.0       100.0        100.0        2.0  +0.0 (p=1.000)
+1638 (rep5+LDPC)       100.0       100.0        100.0        2.0  +0.0 (p=1.000)
+2048 (rep4+LDPC)       100.0       100.0        100.0        2.0  +0.0 (p=1.000)
+2730 (rep3+LDPC)       100.0        98.0        100.0        2.0  +2.0 (p=0.125)
+4096 (rep2+LDPC)        92.0        89.0         93.0        5.2  +4.0 (p=0.008)
+5461 (LDPC 1/3)         65.5        59.5         68.0       17.6  +8.5 (p=0.000)
+6553 (LDPC 2/5)         52.5        51.0         57.0       21.6  +6.0 (p=0.012)
+8192 (rep1+LDPC)        19.5        28.5         30.0       34.2  +1.5 (p=0.375)
+
+   Median filter 3x3
+                  A standard  B improved  C selection  C seconds          C vs B
+512 (rep16+LDPC)       100.0       100.0        100.0        2.0  +0.0 (p=1.000)
+682 (rep12+LDPC)       100.0       100.0        100.0        2.0  +0.0 (p=1.000)
+819 (rep10+LDPC)       100.0       100.0        100.0        2.0  +0.0 (p=1.000)
+1024 (rep8+LDPC)       100.0        99.5        100.0        2.0  +0.5 (p=1.000)
+1365 (rep6+LDPC)       100.0        98.5        100.0        2.0  +1.5 (p=0.250)
+1638 (rep5+LDPC)        99.5        97.5         99.5        2.2  +2.0 (p=0.125)
+2048 (rep4+LDPC)        98.0        94.0         98.0        2.8  +4.0 (p=0.008)
+2730 (rep3+LDPC)        95.0        89.0         95.0        4.0  +6.0 (p=0.000)
+4096 (rep2+LDPC)        79.0        71.5         80.5       10.0  +9.0 (p=0.000)
+5461 (LDPC 1/3)         40.0        34.5         43.0       27.2  +8.5 (p=0.000)
+6553 (LDPC 2/5)         29.0        29.0         33.5       30.8  +4.5 (p=0.035)
+8192 (rep1+LDPC)         8.5        13.0         13.5       38.4  +0.5 (p=1.000)

@@ -1,0 +1,21 @@
+DPR-Stego Phase 6, step 2: an image-based detector (SRNet) on the step-1 images
+SRNet trained from scratch, 10000 steps of 32 random 256x256 crops (whole pairs), tested on full images of pairs it never saw
+
+cover vs stego: 1600 training pairs, 400 test pairs, 19 min
+   accuracy on the training crops (last 2000 steps): 54.9%
+   test accuracy, each image on its own: 48.9% [45.4, 52.3], p = 0.548 against guessing
+   test pairs where the stego image scored higher: 51.0% [46.1, 55.9], p = 0.726
+
+cover vs control: 800 training pairs, 200 test pairs, 19 min
+   accuracy on the training crops (last 2000 steps): 100.0%
+   test accuracy, each image on its own: 100.0% [99.0, 100.0], p = 7.75e-121 against guessing
+   test pairs where the control image scored higher: 100.0% [98.1, 100.0], p = 1.24e-60
+
+Test accuracy while training (for information; the result above is the final model)
+task   cover vs control  cover vs stego
+step                                   
+2000               99.8            48.1
+4000              100.0            50.2
+6000              100.0            51.1
+8000              100.0            50.4
+10000             100.0            48.9

@@ -1,0 +1,17 @@
+# Install PyTorch FIRST, with GPU (CUDA) support, using the command from
+#   https://pytorch.org/get-started/locally/   (see README.md, step 4)
+# Then install everything else with:
+#   pip install -r requirements.txt
+
+diffusers>=0.30
+transformers>=4.40
+accelerate
+safetensors
+numpy
+scipy
+pandas
+matplotlib
+pillow
+tqdm
+cryptography   # ChaCha20 encryption of the hidden bits (Phase 3 on)
+ipykernel   # lets VS Code run the file cell by cell ("Run Cell")

@@ -1,0 +1,237 @@
+{
+  "config": {
+    "n_images": 200,
+    "channels": [
+      "png",
+      "jpeg70"
+    ],
+    "cpu_images": 10,
+    "ladder": [
+      16,
+      12,
+      10,
+      8,
+      6,
+      5,
+      4,
+      3,
+      2,
+      1
+    ],
+    "low_rates": [
+      "1/3",
+      "2/5"
+    ],
+    "calibration_bins": 128,
+    "regen_checks": 3,
+    "workers": "auto",
+    "allow_cpu": false
+  },
+  "phase3_config": {
+    "model_id": "sd2-community/stable-diffusion-2-1-base",
+    "n_images": 200,
+    "height": 512,
+    "width": 512,
+    "num_steps": 50,
+    "guidance_scale": 7.5,
+    "inversion_guidance": 1.0,
+    "batch_size": 4,
+    "attention_slicing": false,
+    "seed": 3030,
+    "key_label": "DPR-Stego Phase 3 experiment key",
+    "jpeg_qualities": [
+      90,
+      70,
+      50
+    ],
+    "codes": [
+      [
+        64,
+        false
+      ],
+      [
+        32,
+        false
+      ],
+      [
+        16,
+        false
+      ],
+      [
+        16,
+        true
+      ],
+      [
+        8,
+        true
+      ],
+      [
+        4,
+        true
+      ],
+      [
+        2,
+        true
+      ],
+      [
+        1,
+        true
+      ]
+    ],
+    "main_code": [
+      4,
+      true
+    ],
+    "ldpc_seed": 0,
+    "ldpc_max_iter": 100,
+    "ldpc_alpha": 0.8,
+    "n_examples_to_save": 8,
+    "allow_cpu": false
+  },
+  "environment": {
+    "python": "3.12.3",
+    "os": "Linux-6.8.0-142-generic-x86_64-with-glibc2.39",
+    "torch": "2.14.1+cu126",
+    "cuda": "12.6",
+    "cudnn": 91002,
+    "diffusers": "0.43.0",
+    "transformers": "5.23.0",
+    "device": "NVIDIA GeForce RTX 4090",
+    "gpu_memory_gb": 23.5,
+    "tf32": false,
+    "dtype": "float32"
+  },
+  "conditions": {
+    "ref": "reference",
+    "rx_fp16": "receiver fp16",
+    "rx_tf32": "receiver TF32",
+    "rx_25": "receiver 25 steps",
+    "rx_100": "receiver 100 steps",
+    "rx_trailing": "receiver trailing steps",
+    "tx_fp16": "sender fp16",
+    "rx_cpu": "receiver on CPU"
+  },
+  "calibration_bins": 128,
+  "workers": 32,
+  "decoding_seconds": 246.74773001670837,
+  "regen_checks": [
+    [
+      0.05575720965862274,
+      0.999755859375
+    ],
+    [
+      0.056353867053985596,
+      0.99908447265625
+    ],
+    [
+      0.04990255832672119,
+      0.9998779296875
+    ]
+  ],
+  "timesteps": {
+    "leading": [
+      981,
+      961,
+      941,
+      921,
+      901,
+      881,
+      861,
+      841,
+      821,
+      801,
+      781,
+      761,
+      741,
+      721,
+      701,
+      681,
+      661,
+      641,
+      621,
+      601,
+      581,
+      561,
+      541,
+      521,
+      501,
+      481,
+      461,
+      441,
+      421,
+      401,
+      381,
+      361,
+      341,
+      321,
+      301,
+      281,
+      261,
+      241,
+      221,
+      201,
+      181,
+      161,
+      141,
+      121,
+      101,
+      81,
+      61,
+      41,
+      21,
+      1
+    ],
+    "trailing": [
+      999,
+      979,
+      959,
+      939,
+      919,
+      899,
+      879,
+      859,
+      839,
+      819,
+      799,
+      779,
+      759,
+      739,
+      719,
+      699,
+      679,
+      659,
+      639,
+      619,
+      599,
+      579,
+      559,
+      539,
+      519,
+      499,
+      479,
+      459,
+      439,
+      419,
+      399,
+      379,
+      359,
+      339,
+      319,
+      299,
+      279,
+      259,
+      239,
+      219,
+      199,
+      179,
+      159,
+      139,
+      119,
+      99,
+      79,
+      59,
+      39,
+      19
+    ]
+  }
+}

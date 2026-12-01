@@ -1,0 +1,19 @@
+condition,channel,messages (image x size),lost with plain decoding,recovered by confidence %,recovered by calibrated %,lost even with calibrated (vs reference calibrated)
+receiver fp16,png,2400,3,100.0,100.0,0
+receiver fp16,jpeg70,2400,10,100.0,100.0,0
+receiver fp16,all,4800,13,100.0,100.0,0
+receiver TF32,png,2400,0,,,0
+receiver TF32,jpeg70,2400,2,100.0,100.0,0
+receiver TF32,all,4800,2,100.0,100.0,0
+receiver 25 steps,png,2400,65,100.0,100.0,44
+receiver 25 steps,jpeg70,2400,25,100.0,100.0,12
+receiver 25 steps,all,4800,90,100.0,100.0,56
+receiver 100 steps,png,2400,4,100.0,100.0,1
+receiver 100 steps,jpeg70,2400,12,100.0,100.0,1
+receiver 100 steps,all,4800,16,100.0,100.0,2
+receiver trailing steps,png,2400,12,100.0,100.0,3
+receiver trailing steps,jpeg70,2400,10,100.0,100.0,2
+receiver trailing steps,all,4800,22,100.0,100.0,5
+sender fp16,png,2400,16,100.0,100.0,8
+sender fp16,jpeg70,2400,32,100.0,100.0,13
+sender fp16,all,4800,48,100.0,100.0,21

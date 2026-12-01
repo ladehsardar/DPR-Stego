@@ -1,0 +1,802 @@
+[
+ {
+  "coco_image_id": 349837,
+  "prompt": "The refrigerators are lined up against the wall."
+ },
+ {
+  "coco_image_id": 66886,
+  "prompt": "A baby girl is holding a pink brush as she scratches her head."
+ },
+ {
+  "coco_image_id": 324258,
+  "prompt": "Adults playing in living room using remote controllers."
+ },
+ {
+  "coco_image_id": 11760,
+  "prompt": "A group of zebras walking away from trees."
+ },
+ {
+  "coco_image_id": 517069,
+  "prompt": "Two women waiting at a bench next to a street."
+ },
+ {
+  "coco_image_id": 6040,
+  "prompt": "A blue and white train is moving on the rails."
+ },
+ {
+  "coco_image_id": 567898,
+  "prompt": "Three round plates filled with artistically presented food."
+ },
+ {
+  "coco_image_id": 559099,
+  "prompt": "Several cows are seen grazing in a field."
+ },
+ {
+  "coco_image_id": 212226,
+  "prompt": "A person in a the reflection of a truck mirror."
+ },
+ {
+  "coco_image_id": 514508,
+  "prompt": "A man in bowler hat and lab coat by people in a tv frame."
+ },
+ {
+  "coco_image_id": 176606,
+  "prompt": "A goat alongside a house, trying to go through the bushes"
+ },
+ {
+  "coco_image_id": 419098,
+  "prompt": "Multiple pairs of scissors attached by a beaded metal string."
+ },
+ {
+  "coco_image_id": 49259,
+  "prompt": "A man with his shirt off sitting by the shoreline sunning himself."
+ },
+ {
+  "coco_image_id": 464144,
+  "prompt": "The man is skiing down the hill with his goggles up."
+ },
+ {
+  "coco_image_id": 378605,
+  "prompt": "A table with a napkin, doughnut on a plate, and a cup of coffee."
+ },
+ {
+  "coco_image_id": 243495,
+  "prompt": "a toilet with writing under the lid"
+ },
+ {
+  "coco_image_id": 379476,
+  "prompt": "A long tunnel with a long table with lots of seats and candles next to wine glasses."
+ },
+ {
+  "coco_image_id": 407403,
+  "prompt": "A painting of a white vase holding yellow tulips."
+ },
+ {
+  "coco_image_id": 108440,
+  "prompt": "A train that is on a rail over a bridge."
+ },
+ {
+  "coco_image_id": 74200,
+  "prompt": "Surf boards adorn the windows of a dessert shop."
+ },
+ {
+  "coco_image_id": 310622,
+  "prompt": "Corner of Broadway, West 32nd Street, and Korea Way."
+ },
+ {
+  "coco_image_id": 166259,
+  "prompt": "A group of fur ducks walks along a wooden walkway."
+ },
+ {
+  "coco_image_id": 325483,
+  "prompt": "Two men play a game with Wii remotes."
+ },
+ {
+  "coco_image_id": 577862,
+  "prompt": "A giraffe examining the back of another giraffe."
+ },
+ {
+  "coco_image_id": 7278,
+  "prompt": "there is a male surfer that is riding in the wave"
+ },
+ {
+  "coco_image_id": 576052,
+  "prompt": "A female horse rider mounted near a body of water and mountains."
+ },
+ {
+  "coco_image_id": 261116,
+  "prompt": "A table filled with a cake and paper plates with ice cream and cake."
+ },
+ {
+  "coco_image_id": 537270,
+  "prompt": "Three students check their cell phones in a classroom."
+ },
+ {
+  "coco_image_id": 532690,
+  "prompt": "A woman playing a Wii game with other people."
+ },
+ {
+  "coco_image_id": 128675,
+  "prompt": "A man holding one water ski at the lake."
+ },
+ {
+  "coco_image_id": 428111,
+  "prompt": "A man riding a skateboard up the side of a ramp."
+ },
+ {
+  "coco_image_id": 18770,
+  "prompt": "A man in a suit with a blue tie and vest."
+ },
+ {
+  "coco_image_id": 567886,
+  "prompt": "A white teddy bear laying on top of a blue rug."
+ },
+ {
+  "coco_image_id": 474167,
+  "prompt": "A woven basket with slices of pizza in it"
+ },
+ {
+  "coco_image_id": 107554,
+  "prompt": "a surf board leaning on a wheel barrel"
+ },
+ {
+  "coco_image_id": 299887,
+  "prompt": "A man and a woman are posing next to a red motorcycle."
+ },
+ {
+  "coco_image_id": 217872,
+  "prompt": "Woman snow boarding off of a cliff in the air."
+ },
+ {
+  "coco_image_id": 496954,
+  "prompt": "A slice of cake sitting top of a white plate."
+ },
+ {
+  "coco_image_id": 57027,
+  "prompt": "An adult elephant is pictured walking with a baby elephant."
+ },
+ {
+  "coco_image_id": 166918,
+  "prompt": "A group of people sitting down at a dining room table next to dishes."
+ },
+ {
+  "coco_image_id": 333237,
+  "prompt": "There is a room with rose wallpaper and a large bed."
+ },
+ {
+  "coco_image_id": 544444,
+  "prompt": "A person skis down a snowy hill."
+ },
+ {
+  "coco_image_id": 417249,
+  "prompt": "A woman is carrying many packages in an office building"
+ },
+ {
+  "coco_image_id": 53626,
+  "prompt": "A group of people standing on ski's in the snow."
+ },
+ {
+  "coco_image_id": 292082,
+  "prompt": "an old photo of a little girl sitting on her dads lap"
+ },
+ {
+  "coco_image_id": 266400,
+  "prompt": "a row of motorcycles parked on a city street"
+ },
+ {
+  "coco_image_id": 227399,
+  "prompt": "A transporting cart parked in a street while passengers board."
+ },
+ {
+  "coco_image_id": 173383,
+  "prompt": "A two layer cake sitting on top of a table."
+ },
+ {
+  "coco_image_id": 45596,
+  "prompt": "A view A large metal structure near the side of a building"
+ },
+ {
+  "coco_image_id": 400794,
+  "prompt": "A man sitting at a table eating food from a plate."
+ },
+ {
+  "coco_image_id": 341828,
+  "prompt": "a man talking on a cellphone sitting at a table."
+ },
+ {
+  "coco_image_id": 366141,
+  "prompt": "a cat laying on top of a chair in the living room"
+ },
+ {
+  "coco_image_id": 147518,
+  "prompt": "A bathroom that has magazine rack and small cabinet."
+ },
+ {
+  "coco_image_id": 430871,
+  "prompt": "A parking meter next to a handicap parking space."
+ },
+ {
+  "coco_image_id": 421923,
+  "prompt": "a glass vase with some flowers coming out of it"
+ },
+ {
+  "coco_image_id": 504580,
+  "prompt": "Two giraffes during day in field of grasses."
+ },
+ {
+  "coco_image_id": 189436,
+  "prompt": "A carved bear that has a ribbon around the neck."
+ },
+ {
+  "coco_image_id": 1353,
+  "prompt": "some children are riding on a mini orange train"
+ },
+ {
+  "coco_image_id": 463690,
+  "prompt": "The man is lying on the sidewalk with one leg in the air."
+ },
+ {
+  "coco_image_id": 171740,
+  "prompt": "A couch in a living room with walls lined with a bookcase and pictures."
+ },
+ {
+  "coco_image_id": 111609,
+  "prompt": "A man is sleeping with the covers pulled up high."
+ },
+ {
+  "coco_image_id": 464358,
+  "prompt": "a bed room with a neatly made bed"
+ },
+ {
+  "coco_image_id": 171757,
+  "prompt": "a couple of people that are standing up in a room"
+ },
+ {
+  "coco_image_id": 164885,
+  "prompt": "A man riding skis down a snow covered path."
+ },
+ {
+  "coco_image_id": 325347,
+  "prompt": "A man on a tennis court playing tennis"
+ },
+ {
+  "coco_image_id": 109827,
+  "prompt": "A teddy bear leaning against a tree next to the road."
+ },
+ {
+  "coco_image_id": 547336,
+  "prompt": "The woman sits on the curb writing on a notepad near a fire hydrant."
+ },
+ {
+  "coco_image_id": 384513,
+  "prompt": "a small horse is attached to a cart on the side of a road"
+ },
+ {
+  "coco_image_id": 167353,
+  "prompt": "An old wooden clock attached to the wall"
+ },
+ {
+  "coco_image_id": 552612,
+  "prompt": "A herd of sheep grazing on a lush green field."
+ },
+ {
+  "coco_image_id": 205105,
+  "prompt": "A man holding a tennis racquet on a tennis court."
+ },
+ {
+  "coco_image_id": 477805,
+  "prompt": "A man with glasses sitting in front of a laptop computer."
+ },
+ {
+  "coco_image_id": 299355,
+  "prompt": "some gross ass vegetables that look slimy AF"
+ },
+ {
+  "coco_image_id": 203389,
+  "prompt": "A group of young people riding motorcycles near a river."
+ },
+ {
+  "coco_image_id": 344614,
+  "prompt": "A clock town sits in the middle of a city."
+ },
+ {
+  "coco_image_id": 306733,
+  "prompt": "Bathroom with sink, shower, towels, curtain, and more with window"
+ },
+ {
+  "coco_image_id": 511453,
+  "prompt": "A pizza with french fries on it on a table."
+ },
+ {
+  "coco_image_id": 332455,
+  "prompt": "a close up of a toilet with a pink seat and lid"
+ },
+ {
+  "coco_image_id": 320490,
+  "prompt": "A little boy is swinging a baseball bat at a ball."
+ },
+ {
+  "coco_image_id": 547816,
+  "prompt": "A view of a bathroom with the shower curtain open."
+ },
+ {
+  "coco_image_id": 154004,
+  "prompt": "a few people that are standing on a beach"
+ },
+ {
+  "coco_image_id": 514376,
+  "prompt": "A trolley is going down the street while a car passes it."
+ },
+ {
+  "coco_image_id": 224119,
+  "prompt": "A row of seats inside of an airplane."
+ },
+ {
+  "coco_image_id": 217957,
+  "prompt": "A clock is shown with gold detailing around it."
+ },
+ {
+  "coco_image_id": 151820,
+  "prompt": "A group of people sitting down to eat and having conversations."
+ },
+ {
+  "coco_image_id": 228214,
+  "prompt": "A Marine that is looking at his cell phone."
+ },
+ {
+  "coco_image_id": 507575,
+  "prompt": "A computer desk with electronics on it and other desk accessories"
+ },
+ {
+  "coco_image_id": 5037,
+  "prompt": "A passenger bus pulling up to the side of a street."
+ },
+ {
+  "coco_image_id": 240250,
+  "prompt": "A woman sitting down at a table with pizza."
+ },
+ {
+  "coco_image_id": 63154,
+  "prompt": "A surfer is riding a wave in light blue water."
+ },
+ {
+  "coco_image_id": 376112,
+  "prompt": "A mob of skier skiing down a snow covered mountain side."
+ },
+ {
+  "coco_image_id": 61584,
+  "prompt": "a couple is sitting on a statue of a horse and some plants"
+ },
+ {
+  "coco_image_id": 369081,
+  "prompt": "A group of horses are grazing in the field."
+ },
+ {
+  "coco_image_id": 567197,
+  "prompt": "an old black and white photo of cars parked near a building"
+ },
+ {
+  "coco_image_id": 570448,
+  "prompt": "A man sanding on a boat next to a beach."
+ },
+ {
+  "coco_image_id": 32570,
+  "prompt": "A man riding a wave on top of a white surfboard."
+ },
+ {
+  "coco_image_id": 148739,
+  "prompt": "A person in a wet suit on a surfboard"
+ },
+ {
+  "coco_image_id": 61658,
+  "prompt": "A picture of some food on a plate"
+ },
+ {
+  "coco_image_id": 39951,
+  "prompt": "A young boy taking a swing at a tennis ball"
+ },
+ {
+  "coco_image_id": 551350,
+  "prompt": "The picnic table under the tree is empty of people."
+ },
+ {
+  "coco_image_id": 98497,
+  "prompt": "A traffic sign that has a picture of a man holding a surfboard on it."
+ },
+ {
+  "coco_image_id": 270244,
+  "prompt": "A zebra all by itself in the green forest."
+ },
+ {
+  "coco_image_id": 183049,
+  "prompt": "A book shelf filled with lots of colorful books."
+ },
+ {
+  "coco_image_id": 211825,
+  "prompt": "A man blowing out candles on a cake."
+ },
+ {
+  "coco_image_id": 515077,
+  "prompt": "a lady playing with a wii on a large screen"
+ },
+ {
+  "coco_image_id": 436617,
+  "prompt": "THERE IS A GROUP OF PEOPLE SITTING AT A TABLE"
+ },
+ {
+  "coco_image_id": 125405,
+  "prompt": "Two brown and white dogs running in a park."
+ },
+ {
+  "coco_image_id": 397133,
+  "prompt": "A man is in a kitchen making pizzas."
+ },
+ {
+  "coco_image_id": 1490,
+  "prompt": "A man in a wet suit stands on a surfboard and rows with a paddle."
+ },
+ {
+  "coco_image_id": 447342,
+  "prompt": "Two buses in city with other cars and trees."
+ },
+ {
+  "coco_image_id": 358195,
+  "prompt": "A little girl wearing pajamas is riding on a skateboard."
+ },
+ {
+  "coco_image_id": 335529,
+  "prompt": "A wooden bench sitting next to a large body of water."
+ },
+ {
+  "coco_image_id": 8762,
+  "prompt": "Street lights and a lit up street sign at an intersection."
+ },
+ {
+  "coco_image_id": 345252,
+  "prompt": "A boy waring headphones is playing a game on his computer."
+ },
+ {
+  "coco_image_id": 577182,
+  "prompt": "A bird sitting on top of a park bench."
+ },
+ {
+  "coco_image_id": 212166,
+  "prompt": "A child with a messy face eating a plate of food with hands"
+ },
+ {
+  "coco_image_id": 216516,
+  "prompt": "A man that is standing on ski's in the snow."
+ },
+ {
+  "coco_image_id": 493864,
+  "prompt": "A man standing on a wet beach holding a blue board."
+ },
+ {
+  "coco_image_id": 414638,
+  "prompt": "A white plate with a sliced up piece of food on top of it."
+ },
+ {
+  "coco_image_id": 433243,
+  "prompt": "a zebra and a giraffe stand next to each other."
+ },
+ {
+  "coco_image_id": 785,
+  "prompt": "A woman posing for the camera standing on skis."
+ },
+ {
+  "coco_image_id": 426203,
+  "prompt": "A skateboarder is riding along the top of a rail."
+ },
+ {
+  "coco_image_id": 416451,
+  "prompt": "Two men in living room playing a game with a Nintendo Wii controller."
+ },
+ {
+  "coco_image_id": 110359,
+  "prompt": "Commercial jet passing overhead on bright cloudless sky."
+ },
+ {
+  "coco_image_id": 17178,
+  "prompt": "Horses communing with each other on a shady street."
+ },
+ {
+  "coco_image_id": 311190,
+  "prompt": "A dog wearing a hat while in a car."
+ },
+ {
+  "coco_image_id": 488710,
+  "prompt": "A woman standing next to a princess parking only sign."
+ },
+ {
+  "coco_image_id": 213593,
+  "prompt": "A red stop sign sitting on the side of a tall building."
+ },
+ {
+  "coco_image_id": 72281,
+  "prompt": "The young man in the cap jumps up on a skateboard."
+ },
+ {
+  "coco_image_id": 409867,
+  "prompt": "A tall clear glass window with two cats sitting at the base of it."
+ },
+ {
+  "coco_image_id": 61418,
+  "prompt": "Several children attentively play a game of curling together."
+ },
+ {
+  "coco_image_id": 35326,
+  "prompt": "A stove back splash with a granite design."
+ },
+ {
+  "coco_image_id": 289594,
+  "prompt": "A man in a hat leaning against a pole"
+ },
+ {
+  "coco_image_id": 10092,
+  "prompt": "A green netted bed in a light filled bedroom."
+ },
+ {
+  "coco_image_id": 450202,
+  "prompt": "A plate filled with food sitting next to three glasses."
+ },
+ {
+  "coco_image_id": 479155,
+  "prompt": "Two young kids interacting in the grocery store produce section."
+ },
+ {
+  "coco_image_id": 542089,
+  "prompt": "a bathroom with a bath tub a sink and a mirror"
+ },
+ {
+  "coco_image_id": 545958,
+  "prompt": "A cow standing outside of a white building with a blue entrance."
+ },
+ {
+  "coco_image_id": 336628,
+  "prompt": "A man in dinosaur covered clown suit talking on a phone on a trolley"
+ },
+ {
+  "coco_image_id": 350405,
+  "prompt": "A snowboarder sailing down a snowy hillside on a mountain."
+ },
+ {
+  "coco_image_id": 328430,
+  "prompt": "A tennis ball and a woman with a racket on a tennis court."
+ },
+ {
+  "coco_image_id": 289702,
+  "prompt": "Large black dog sitting in front of a big mirror."
+ },
+ {
+  "coco_image_id": 33109,
+  "prompt": "A semi truck is driving down a street."
+ },
+ {
+  "coco_image_id": 431848,
+  "prompt": "A man is doing a trick on a sidewalk curb."
+ },
+ {
+  "coco_image_id": 288042,
+  "prompt": "A gentleman walking in the rain along a river."
+ },
+ {
+  "coco_image_id": 410712,
+  "prompt": "A yellow and black traffic sign with buildings in background."
+ },
+ {
+  "coco_image_id": 297427,
+  "prompt": "A man holding a cheeseburger made out of donuts."
+ },
+ {
+  "coco_image_id": 263068,
+  "prompt": "A man in dark clothing is on a cement step doing a trick with his skateboard."
+ },
+ {
+  "coco_image_id": 359677,
+  "prompt": "A man riding a kiteboard over the ocean under a gray sky."
+ },
+ {
+  "coco_image_id": 570782,
+  "prompt": "Three computers without screens sit on a desk."
+ },
+ {
+  "coco_image_id": 4495,
+  "prompt": "A living room with a couch and chair."
+ },
+ {
+  "coco_image_id": 64499,
+  "prompt": "Thin-striped zebras huddle near the wall of their zoo enclosure"
+ },
+ {
+  "coco_image_id": 138819,
+  "prompt": "The view of a bathroom with a wall mounted sink."
+ },
+ {
+  "coco_image_id": 67406,
+  "prompt": "A pair of men fly a kite in a grassy field."
+ },
+ {
+  "coco_image_id": 38048,
+  "prompt": "A red fire hydrant on a city sidewalk."
+ },
+ {
+  "coco_image_id": 9772,
+  "prompt": "A person is taking a picture of a hotel bathroom."
+ },
+ {
+  "coco_image_id": 476810,
+  "prompt": "a cat is on a table next to a remote"
+ },
+ {
+  "coco_image_id": 242724,
+  "prompt": "Two very sexy women in bikinis riding horses in the ocean."
+ },
+ {
+  "coco_image_id": 522889,
+  "prompt": "Venus Williams is swinging at the tennis ball at the game."
+ },
+ {
+  "coco_image_id": 410496,
+  "prompt": "A man plays tennis during a competition while a crowd looks on."
+ },
+ {
+  "coco_image_id": 534601,
+  "prompt": "A stuffed, white bear is on the bed with a person."
+ },
+ {
+  "coco_image_id": 384670,
+  "prompt": "Two people on a blue and green tennis court."
+ },
+ {
+  "coco_image_id": 486112,
+  "prompt": "A man is spraying an elephant with a water hose."
+ },
+ {
+  "coco_image_id": 221281,
+  "prompt": "A group of giraffes walking in the sand."
+ },
+ {
+  "coco_image_id": 218091,
+  "prompt": "A bedroom with a large bed sitting next to a black dresser."
+ },
+ {
+  "coco_image_id": 159684,
+  "prompt": "A high speed train is seen in the station."
+ },
+ {
+  "coco_image_id": 308545,
+  "prompt": "A little child riding on top of a white horse."
+ },
+ {
+  "coco_image_id": 567011,
+  "prompt": "A person riding a beautiful wave very smooth"
+ },
+ {
+  "coco_image_id": 418961,
+  "prompt": "Closeup of a decorative gold and grey clock."
+ },
+ {
+  "coco_image_id": 22935,
+  "prompt": "A girl chasing after a soccer ball with an opposing team member close behind"
+ },
+ {
+  "coco_image_id": 550349,
+  "prompt": "A bus about to stop to pick up passengers."
+ },
+ {
+  "coco_image_id": 227898,
+  "prompt": "A street scene with a horse pulling a white carriage."
+ },
+ {
+  "coco_image_id": 185157,
+  "prompt": "A blue sign points the way to the road."
+ },
+ {
+  "coco_image_id": 105923,
+  "prompt": "Elephant displayed in window of city building near roadway."
+ },
+ {
+  "coco_image_id": 421455,
+  "prompt": "Guy takes a picture of his dog in the backseat through his side mirror."
+ },
+ {
+  "coco_image_id": 179265,
+  "prompt": "A yellow bus with tinted windows driving uphill down a street."
+ },
+ {
+  "coco_image_id": 99114,
+  "prompt": "A group of people crossing a street next to tall buildings."
+ },
+ {
+  "coco_image_id": 186980,
+  "prompt": "A wooden table with two chairs next to a sink."
+ },
+ {
+  "coco_image_id": 579091,
+  "prompt": "A plate of broccoli and meat on a table."
+ },
+ {
+  "coco_image_id": 143931,
+  "prompt": "A political candidate advertisement on the side of a coach bus."
+ },
+ {
+  "coco_image_id": 475150,
+  "prompt": "A giraffe stands near a tree in the wilderness."
+ },
+ {
+  "coco_image_id": 44279,
+  "prompt": "Two men work in the kitchen of a restaurant."
+ },
+ {
+  "coco_image_id": 424721,
+  "prompt": "A frying pan filled with vegetables and apples."
+ },
+ {
+  "coco_image_id": 47571,
+  "prompt": "Some people sit in a carriage pulled by a horse."
+ },
+ {
+  "coco_image_id": 5001,
+  "prompt": "A group of people cutting a ribbon on a street."
+ },
+ {
+  "coco_image_id": 182611,
+  "prompt": "A man making his plate with a table full of food."
+ },
+ {
+  "coco_image_id": 127270,
+  "prompt": "A woman holding a tennis racket in her hand"
+ },
+ {
+  "coco_image_id": 99054,
+  "prompt": "some planes on an air port run way"
+ },
+ {
+  "coco_image_id": 489611,
+  "prompt": "A young boy holding Nintendo Wii game controllers."
+ },
+ {
+  "coco_image_id": 229948,
+  "prompt": "a wagon that is being pulled by some horse"
+ },
+ {
+  "coco_image_id": 160012,
+  "prompt": "A close up of a pizza pie sitting on a table."
+ },
+ {
+  "coco_image_id": 452891,
+  "prompt": "A white dog standing on top of a wooden bench."
+ },
+ {
+  "coco_image_id": 471789,
+  "prompt": "people on a gold course enjoy a few games"
+ },
+ {
+  "coco_image_id": 259854,
+  "prompt": "Two street signs are sitting on top of the pole"
+ },
+ {
+  "coco_image_id": 178028,
+  "prompt": "A bathroom vanity sink with a large mirror and hairdryer on the wall."
+ },
+ {
+  "coco_image_id": 130586,
+  "prompt": "a boy making a face while running to get his kite in the air"
+ },
+ {
+  "coco_image_id": 452515,
+  "prompt": "A woman in white dress playing a game of tennis."
+ },
+ {
+  "coco_image_id": 126110,
+  "prompt": "The dog is perched on the seat of the car looking out the window"
+ },
+ {
+  "coco_image_id": 261982,
+  "prompt": "A man flying through the air while riding a skateboard."
+ },
+ {
+  "coco_image_id": 94326,
+  "prompt": "A white statue holding open a newspaper while sitting on a bench."
+ }
+]

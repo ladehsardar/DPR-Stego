@@ -1,0 +1,66 @@
+{
+  "config": {
+    "model_id": "sd2-community/stable-diffusion-2-1-base",
+    "n_images": 10,
+    "height": 512,
+    "width": 512,
+    "num_steps": 50,
+    "guidance_scale": 7.5,
+    "seed": 4040,
+    "key_label": "DPR-Stego Phase 4 tuning key",
+    "jpeg_quality": 70,
+    "refine_lrs": [
+      0.03,
+      0.1
+    ],
+    "refine_steps": 300,
+    "refine_checkpoints": [
+      0,
+      50,
+      100,
+      200,
+      300
+    ],
+    "invert_at": [
+      100,
+      300
+    ],
+    "fixed_point_iters": 3,
+    "refine_tf32": true,
+    "main_code": [
+      4,
+      true
+    ],
+    "allow_cpu": false
+  },
+  "environment": {
+    "python": "3.12.3",
+    "os": "Linux-6.8.0-142-generic-x86_64-with-glibc2.39",
+    "torch": "2.14.1+cu126",
+    "cuda": "12.6",
+    "cudnn": 91002,
+    "diffusers": "0.43.0",
+    "transformers": "5.23.0",
+    "device": "NVIDIA GeForce RTX 4090",
+    "gpu_memory_gb": 23.5,
+    "tf32": false,
+    "dtype": "float32"
+  },
+  "best": [
+    {
+      "channel": "jpeg70",
+      "receiver": "jpeg-aware clean-up, lr 0.1, 300 steps, standard g1",
+      "accuracy": 0.837530517578125,
+      "info plain": 0.3598152551481426,
+      "info confidence": 0.39371727208001395
+    },
+    {
+      "channel": "png",
+      "receiver": "plain clean-up, lr 0.03, 300 steps, exact g7.5 x3",
+      "accuracy": 0.965521240234375,
+      "info plain": 0.7836222918107866,
+      "info confidence": 0.7849232626126165
+    }
+  ],
+  "jpeg_model_psnr_db": 44.894949346816006
+}
