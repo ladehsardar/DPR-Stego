@@ -36,18 +36,21 @@ message:
 | `phase6_security.py` | Noise-space warden (NS-DSer style) on 2,000 cover/stego pairs and a control |
 | `phase6_srnet.py` | Image-domain warden (SRNet) on the same images |
 | `phase6_mismatch.py` | Sender-receiver mismatch (precision, TF32, step count, timestep spacing, CPU) |
-| `paper_figures.py` | Redraws Figures 2-4 of the paper from the result files |
+| `theory_reference.py` | Numbers of the theoretical analysis (Section 3.5) and the Gaussian reference in Table 2 |
+| `paper_figures.py` | Redraws Figures 2-5 of the paper from the result files |
 | `results/` | Summary files and tables of the runs reported in the paper |
 
 ## Where each result appears in the paper
 
 | Paper | Scripts |
 | --- | --- |
-| Section 4.2, Fig. 2 (dashed lines), Table 2 (columns S) | `phase2_pilot.py`, `phase3_messages.py`, `phase4_analysis.py` |
+| Section 3.5, Table 2 (column Gauss.) | `theory_reference.py` |
+| Section 4.2, Fig. 2 (dashed lines), Table 2 (rows S) | `phase2_pilot.py`, `phase3_messages.py`, `phase4_analysis.py` |
 | Section 4.3, Fig. 2 (solid lines), Tables 2 and 3 | `phase4_tune.py`, `phase4_tune2.py`, `phase4_receiver.py`, `phase4_analysis.py` |
-| Section 4.4, Fig. 3, Table 3 | `phase5_robustness.py`, `phase5_selection.py` |
-| Section 4.6, Fig. 4a | `phase6_security.py`, `phase6_srnet.py` |
-| Section 4.7, Fig. 4b | `phase6_mismatch.py` |
+| Section 4.4, Fig. 3, Tables 2 and 3 | `phase5_robustness.py`, `phase5_selection.py` |
+| Section 4.5, Table 4 | No separate run: repetition codes from `phase3_messages.py`, the other rows from `phase4_analysis.py` and `phase5_selection.py` |
+| Section 4.6, Fig. 4 | `phase6_security.py`, `phase6_srnet.py` |
+| Section 4.7, Fig. 5 | `phase6_mismatch.py` |
 
 ## Requirements
 
@@ -97,6 +100,7 @@ Run the scripts in this order. The times are for an RTX 4090.
 | 10 | `python phase6_srnet.py` | about 1 hour |
 | 11 | `python phase6_mismatch.py` | 1.5-2 hours |
 | 12 | `python paper_figures.py` | a few seconds |
+| 13 | `python theory_reference.py` | under a minute (CPU only) |
 
 Each script writes its results to `results/<script name>/`: a summary file
 (`summary.txt`) with the main numbers, CSV tables, figures, and `run_info.json`,

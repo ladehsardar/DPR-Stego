@@ -1,15 +1,15 @@
-"""Redraws Figures 2-4 of the paper from the result files.
+"""Redraws Figures 2-5 of the paper from the result files.
 
 Run it after phase4_analysis.py and phase5_selection.py:
     python paper_figures.py
 
 Figure 2 reads results/phase4_analysis/summary.txt and Figure 3 reads
-results/phase5_selection/summary.txt. The values in Figure 4 are copied from
+results/phase5_selection/summary.txt. The values in Figures 4 and 5 are copied from
 results/phase6_security/summary.txt, results/phase6_srnet/summary.txt and
 results/phase6_mismatch/summary.txt. The figures are written as PDF and PNG to
-results/paper_figures. They are drawn at the text width of the ETRI Journal
-template with 6-8 pt text in Liberation Serif (metrically identical to Times
-New Roman); another serif font is used if Liberation Serif is not installed.
+results/paper_figures, with 6-8 pt text in Liberation Serif (metrically
+identical to Times New Roman); another serif font is used if Liberation Serif
+is not installed.
 """
 import re
 from pathlib import Path
@@ -136,7 +136,7 @@ h, l = axes[0][0].get_legend_handles_labels()
 fig.legend(h, l, loc="outside lower center", ncol=3, frameon=False, handlelength=2.2)
 save(fig, "fig3_progressive")
 
-# Figure 4: values from the Phase 6 summary files
+# Figures 4 and 5: values from the Phase 6 summary files
 det = {  # detector: (cover vs stego: acc, lo, hi), (cover vs control: acc, lo, hi)
     "FLD ensemble\n(NS-DSer)": ((50.6, 49.1, 52.2), (100.0, 99.8, 100.0)),
     "logistic\nregression": ((50.1, 48.6, 51.7), (100.0, 99.8, 100.0)),
@@ -150,40 +150,40 @@ mm = [("receiver 16-bit", 0.217, 0.271), ("receiver TF32", 0.021, 0.024), ("rece
       ("sender 16-bit", 2.899, 12.213), ("receiver on CPU", 0.000, None)]
 y = np.arange(len(mm))
 
-# Figure 4 (combined): (a) detection accuracy, (b) sender-receiver mismatch
-fig, (axa, axb) = plt.subplots(1, 2, figsize=(TEXTW, 1.85), layout="constrained",
-                               gridspec_kw={"width_ratios": [1.0, 1.0]})
+# Figure 4: detection accuracy of the two wardens (Section 4.6)
+fig, ax = plt.subplots(figsize=(COLW, 2.0), layout="constrained")
 for j, (lab, color) in enumerate((("cover vs stego (DPR-Stego)", BLUE), ("cover vs control", ORANGE))):
     vals = [det[n][j] for n in names]
     pos = xs + (j - 0.5) * 0.38
-    axa.bar(pos, [v[0] for v in vals], width=0.36, color=color, label=lab, zorder=3)
-    axa.errorbar(pos, [v[0] for v in vals], yerr=[[v[0] - v[1] for v in vals], [v[2] - v[0] for v in vals]],
-                 fmt="none", ecolor=INK, elinewidth=0.8, capsize=2, zorder=4)
-axa.axhline(50, color=INK2, lw=0.7, ls=":", zorder=2)
-axa.set_xticks(xs)
-axa.set_xticklabels(names)
-axa.set_ylim(0, 128)
-axa.set_yticks([0, 20, 40, 60, 80, 100])
-axa.set_ylabel("detection accuracy (%)")
-axa.grid(True, axis="y", color=GRID, lw=0.5, zorder=0)
-axa.legend(loc="upper center", ncol=2, frameon=False, handlelength=1.2, columnspacing=1.0,
-           bbox_to_anchor=(0.5, 1.02))
-axa.set_title("(a) Steganalysis", pad=3)
-axb.barh(y - 0.19, [m[1] for m in mm], height=0.36, color=BLUE, label="PNG", zorder=3)
-axb.barh(y + 0.19, [m[2] if m[2] is not None else 0 for m in mm], height=0.36, color=ORANGE,
-         label="JPEG 70", zorder=3)
+    ax.bar(pos, [v[0] for v in vals], width=0.36, color=color, label=lab, zorder=3)
+    ax.errorbar(pos, [v[0] for v in vals], yerr=[[v[0] - v[1] for v in vals], [v[2] - v[0] for v in vals]],
+                fmt="none", ecolor=INK, elinewidth=0.8, capsize=2, zorder=4)
+ax.axhline(50, color=INK2, lw=0.7, ls=":", zorder=2)
+ax.set_xticks(xs)
+ax.set_xticklabels(names)
+ax.set_ylim(0, 105)
+ax.set_yticks([0, 20, 40, 60, 80, 100])
+ax.set_ylabel("detection accuracy (%)")
+ax.grid(True, axis="y", color=GRID, lw=0.5, zorder=0)
+fig.legend(loc="outside lower center", ncol=2, frameon=False, handlelength=1.2, columnspacing=1.0)
+save(fig, "fig4_security")
+
+# Figure 5: sender-receiver mismatch (Section 4.7)
+fig, ax = plt.subplots(figsize=(COLW, 2.15), layout="constrained")
+ax.barh(y - 0.19, [m[1] for m in mm], height=0.36, color=BLUE, label="PNG", zorder=3)
+ax.barh(y + 0.19, [m[2] if m[2] is not None else 0 for m in mm], height=0.36, color=ORANGE,
+        label="JPEG 70", zorder=3)
 for yi, m in zip(y, mm):
     for off, v in ((-0.19, m[1]), (0.19, m[2])):
         if v is not None:
-            axb.text(v + 0.15, yi + off, f"{v:.2f}" if v < 10 else f"{v:.1f}", va="center", fontsize=6,
-                     color=INK2)
-axb.set_yticks(y)
-axb.set_yticklabels([m[0] for m in mm])
-axb.invert_yaxis()
-axb.set_xlim(0, 14.5)
-axb.set_xlabel("signs that differ from the matched receiver (%)")
-axb.grid(True, axis="x", color=GRID, lw=0.5, zorder=0)
-axb.legend(frameon=False, loc="upper right")
-axb.set_title("(b) Sender–receiver mismatch", pad=3)
-save(fig, "fig4_security_mismatch")
+            ax.text(v + 0.15, yi + off, f"{v:.2f}" if v < 10 else f"{v:.1f}", va="center", fontsize=6,
+                    color=INK2)
+ax.set_yticks(y)
+ax.set_yticklabels([m[0] for m in mm])
+ax.invert_yaxis()
+ax.set_xlim(0, 14.5)
+ax.set_xlabel("signs that differ from the matched receiver (%)")
+ax.grid(True, axis="x", color=GRID, lw=0.5, zorder=0)
+ax.legend(frameon=False, loc="upper right")
+save(fig, "fig5_mismatch")
 print("figures written to", OUT)
